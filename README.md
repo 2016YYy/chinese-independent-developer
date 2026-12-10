@@ -26,8 +26,14 @@
 
 ### 2026 年 12 月 10 号添加
 
-#### Jordan - [GitHub](https://github.com/Frio99)
-* :white_check_mark: [AI Face Swap Live](https://aifaceswaplive.net/)：浏览器内实时换脸工具，上传一张正面照并打开摄像头，就能把自己实时换成照片里的人，头部转动、表情和口型都保留；全程在云端跑，无需安装也无需显卡，Windows 与 Mac（含 Apple Silicon）用 Chrome 或 Edge 都能跑，可经 OBS 窗口采集推流到 Twitch、Kick、YouTube Live；注册送 60 秒免费额度、不绑卡 - [更多介绍](https://aifaceswaplive.net/face-swap-for-streaming)
+#### Bill Chan(香港) - [Github](https://github.com/billpwchan)
+* :white_check_mark: [初雪](https://chuxue.billpwchan.art/?ref=1c7)：让 Mac 桌面跟着季节和节日变的菜单栏应用。冬天雪积在 Dock 和窗口顶上，Dock 上住着会打雪仗的雪人；跨年零点，桌面上的光点从 10 倒数，变成 2027，烟花升起；后面还有新春醒狮、花吹雪、花火大会、七夕和中秋。下雪和节日当天免费，收藏版 ¥1.99，MIT 开源 - [更多介绍](https://github.com/billpwchan/chuxue)
+
+#### 拓元AI团队 - [Github](https://github.com/arbitrarystone)
+* :white_check_mark: [拓元AI](https://tuoyuanai.com/)：一句话成片，全自动拆解剧本、场景、人物、道具、分镜图，专业的 AI 视频制作平台 - [打开团队短片《高燃打斗》的制作画布](https://tuoyuanai.com/inspiration/42?view=process)
+
+#### mango111 - [GitHub](https://github.com/mango111)
+* :white_check_mark: [LyricCut](https://lyriccut.app/)：记得副歌唱了哪几句时，可以直接选歌词行截取那段录音，微调开头和结尾后导出 MP3 或 WAV；剪辑在浏览器内完成，免注册
 
 #### 郭鹏 - [Github](https://github.com/287523023qq-hue)
 * :white_check_mark: [ShotGuard Studio](https://287523023qq-hue.github.io/ai-cinematic-skills/)：AI 视频运镜提示词防废片体检与改写工具，粘贴即梦、可灵、Runway、Sora、Veo 或海螺的提示词，5 毫秒查出假变焦 2D 裁切、多轴运镜冲突和动作叠罗汉等 10 类废片隐患并一键改写；内置 30+ 中英双语电影运镜词库和角色三视图锁脸生成器，纯浏览器本地运行、免费无需注册，另附开源 Edge/Chrome/Firefox 浏览器插件 - [更多介绍](https://github.com/287523023qq-hue/camera-prompt-quickcheck)
