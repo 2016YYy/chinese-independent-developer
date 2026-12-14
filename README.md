@@ -26,6 +26,35 @@
 
 ### 2026 年 12 月 13 号添加
 
+#### PocketAIGC (北京) - [GitHub](https://github.com/Pocketaigc)
+* :white_check_mark: [SeedTopic](https://seedtopic.com/)：出海品牌自助 Reddit 营销与版规预检平台，发帖前自动检查 Subreddit 版规和报价，提供登出态公网可见性核验与 48 小时删帖自动退分，按次积分无订阅 - [更多介绍](https://seedtopic.com/about)
+
+#### liweitan - [Github](https://github.com/liweitan2046-cyber)
+* :white_check_mark: [VideoToLive](https://videotolive.app/zh/)：把视频/静态照片/GIF 转成 iPhone 实况照片（Live Photo）和安卓动态照片，也支持实况转 MP4 与 GIF 透明去背的纯浏览器在线工具，单文件永久免费不限次、本地处理零上传；另开源实况元数据检测工具 live-photo-inspector（MIT 零依赖） - [源码](https://github.com/liweitan2046-cyber/live-photo-inspector)
+
+#### Image Editor AI 团队 - [GitHub](https://github.com/andywang201212-design)
+* :white_check_mark: [Image Editor AI](https://imageeditor-ai.com/)：在线 AI 修图网站，上传 JPEG、PNG 或 WebP 图片后用一句话描述要改的地方，就能去掉多余物体、换背景、调色调光或换一种画面风格，可选模型、画幅比例、分辨率和出图数量，下载前可与原图对比
+
+#### happy - [GitHub](https://github.com/ka-ggg)
+* :white_check_mark: [图片压缩/格式转换小工具](https://ka-ggg.github.io/image-compress/)：批量压缩图片、JPG/PNG/WebP 互转，可调质量、限最大边长或压到指定 KB 以内，逐张对比体积、可打包 ZIP 下载；纯浏览器本地处理、图片不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/image-compress)
+
+#### MuadibUsul(广州) - [GitHub](https://github.com/MuadibUsul)
+* :white_check_mark: [士恒钣金 SheetMetal OS](https://sheetos.cn/)：管道保温与白铁钣金展开下料软件，输入工地实测周长与外弧即可在本机离线生成弯头、三通、大小头、天方地圆等 20 种构件展开图与每站素线表，无需注册即可免费计算并导出无水印 1:1 分层 DXF 切割图（Android / Windows） - [20种构件工具库](https://sheetos.cn/tools/)
+* :white_check_mark: [SheetMetal OS (North America)](https://sushiheng.com/)：面向北美 HVAC 风管与工业管道保温车间的英制钣金展开与自动套料软件，支持 1/16" 分数英寸、ASTM NPS 管径表、1:1 R12 DXF 及 G20 激光/等离子数控切割程序输出
+
+#### milddrunker - [GitHub](https://github.com/milddrunker)
+* :white_check_mark: [Print Crop Proof](https://milddrunker.github.io/print-crop-proof/)：框住画里的签名或主体，一次导出五种相框比例；也能在一张 6 寸相纸上排好 24 个尺寸的心形吊坠照片；免费试用，图片只在本机处理；欢迎用示例图试裁，看看想留的部分能否完整保留
+
+#### jedzqer - [GitHub](https://github.com/jedzqer)
+* :white_check_mark: [Tilefold](https://github.com/jedzqer/Tilefold)：像用手机文件夹一样整理 Windows 11 桌面，拖动图标分组，单击启动应用，文件留在原处
+
+#### LessSimpleSlow - [GitHub](https://github.com/LessSimpleSlow)
+* :white_check_mark: [EmoteFit](https://emotefit.com/)：Twitch 和 Discord 表情尺寸工具，在浏览器里裁掉透明留白，预览 28 像素下的表情，一次打包下载三种尺寸，支持动态 GIF，无需注册（免费）
+* :white_check_mark: [FilamentQuote](https://filamentquote.com/)：3D 打印成本与报价计算器，在浏览器本地读取 G-code，分开估算满盘和尾盘的耗材与工时，可生成客户报价单，免费免注册
+
+#### rain(深圳) - [Github](https://github.com/wang1309)
+* :white_check_mark: [uimg](https://uimg.app)：AI 图片工具站，包含图片到图片生成、AI 滤镜等图片生成功能，支持每日免费额度
+
 #### NovaDev Studio - [GitHub](https://github.com/Dreamt-Deer-Waking-Fish)
 * :white_check_mark: [账单体检官 2026 (BillWrapped)](https://dreamt-deer-waking-fish.github.io/billwrapped-2026/)：100% 浏览器本地零上传合并微信支付（UTF-8）与支付宝（原版 GBK 自动转码）年度账单，自动剔除余额宝/提现/退款互转，3 秒生成 9:16 朋友圈可晒消费人格长图
 * :white_check_mark: [发票合合 (InvoiceMerge)](https://dreamt-deer-waking-fish.github.io/invoice-merge/)：纯浏览器本地将 PDF/图片电子发票一键排成 A4 二合一/四合一裁剪虚线打印版，自动识别发票号、开票日期与价税合计并防重复报销，导出 Excel 报销台账
@@ -4110,60 +4139,6 @@
 #### Shawn(北京) - [Github](https://github.com/ShawnHacks), [博客](https://indietion.com/)
 * :white_check_mark: [AITrustList](https://aitrustlist.com/)：AI工具目录导航网站，收录AI工具并对网站做流量排名
 * :white_check_mark: [Needoh Fun](https://needoh.fun/)：Needoh 评测指南，以及 Needoh 和其他高端指尖玩具的最新产品资讯，缓解压力，享受乐趣
-
-### 2026 年 5 月 24 号添加
-
-#### XFSeven7 - [Github](https://github.com/XFSeven7)
-* :white_check_mark: [novel-helper](https://github.com/XFSeven7/novel-helper)：网文小说助手，适合长篇连载作者，想自己掌控稿件与设定文件的写作者，希望用 AI 辅助校对与分析、但不想把书稿交给云平台的人。
-
-### 2026 年 5 月 23 号添加
-
-#### HaMuh - [GitHub](https://github.com/HarryMuh)
-* :white_check_mark: [Gemini Omni](https://omni-gemini.ai/)：AI 视频生成工具，支持文本/图片/对话生成带原生同步音效的 4K 电影级短视频，提供多模态参考、角色一致性锁定和对话式编辑
-
-### 2026 年 5 月 22 号添加
-
-#### asui(泉州) - [Github](https://github.com/xingxingc),
-* :white_check_mark: [随机头像](https://appgallery.huawei.com/app/detail?id=com.xing.suijitouxiang)：鸿蒙App，支持鸿蒙5.0以上系统，一键生成风格多样的搞怪头像，支持下载
-
-#### morvanzhou
-* :white_check_mark: [MeTool](https://metool.online)：纯前端在线工具箱，86+ 工具覆盖图片、视频、3D、文档、开发等六大分类，全程浏览器本地处理，文件不上传、无需注册
-
-#### SnowPeakMa - [GitHub](https://github.com/SnowPeakMa)
-* :white_check_mark: [isCompress](https://www.iscompress.com/)：隐私安全的在线图片压缩工具，完全在浏览器本地处理，支持批量压缩与ZIP打包下载
-
-### 2026 年 5 月 20 号添加
-
-#### fayecat - [GitHub](https://github.com/fayecat)
-* :white_check_mark: [Floaty](https://www.floatytool.com/)：让 Mac 任意窗口一键置顶悬浮，专注看视频、写代码、对照文档时无需频繁切换窗口
-* :white_check_mark: [Cloaky](https://www.cloakyapp.com/)：在 Mac 上创建遮挡层，遮住指定区域或敏感内容，适合录屏、演示、线下办公等隐私场景
-* :white_check_mark: [Remindy](https://remindytool.com/)：Mac 上的 Spotlight 风格极简提醒工具，键盘优先，输入自然语言快速创建提醒与待办事项
-
-#### 2569658930(东莞) - [Github](https://github.com/2569658930)
-* :white_check_mark: [Suno Funnel](https://2569658930.github.io/tan/)：AI 音乐翻唱/Remix 提示词一键生成工具，选艺人+填想法+选风格 → 3 秒生成 Suno prompt，内置汽水音乐上传过审攻略、100 条精选 Prompt 模板、15 位艺人风格参数库。零依赖，开箱即用，网页版/命令行双模式。
-
-### 2026 年 5 月 19 号添加
-
-#### Paul Peng（深圳）
-* :white_check_mark: [憩连](https://www.qliann.com)：项目整理工具，按「空间→项目→时刻→事件→子事件」结构管理事件、文件和讨论，可按时间、主题或重要性灵活排列
-
-#### yv1ing(合肥) - [Github](https://github.com/yv1ing)
-* :white_check_mark: [Z3r0](https://z3r0.fans/)：基于多Agent协同的红队协作平台，内置安全领域专家团队和可控沙盒环境，自动化完成情报、渗透、逆向等工作
-
-### 2026 年 5 月 18 号添加
-
-#### worminone - [Github](https://github.com/worminone)
-* :white_check_mark: [Where Is This Place](https://whereisthisplace.app)：基于人工智能的定位查找应用，能够从照片、截图和旅行图片中识别出地点，上传图片即可利用AI图像识别技术发现所在国家、城市、地标、旅游景点或确切位置
-
-#### worminone - [Github](https://github.com/worminone)
-* :white_check_mark: [WhatsMyName App](https://whatsmynameapp.app/)：在 700 多个社交媒体平台、游戏网站、论坛和网站上查找用户名，搜索社交资料并检查账户可用性。
-
-#### godfengliang - [Github](https://github.com/godfengliang)
-* :white_check_mark: [Leakscope](https://leakscope.surge.sh/)：浏览器指纹检测工具，单 HTML 文件，零依赖，可离线使用
-* :white_check_mark: [Pixelsqueeze](https://pixelsqueeze.surge.sh/)：图片压缩工具，支持精确尺寸，单HTML文件，零依赖，可离线使用
-* :white_check_mark: [Envguard](https://envguard.surge.sh/)：代码秘密扫描工具，单HTML文件，零依赖，支持离线使用 - [GitHub 仓库](https://github.com/godfengliang/envguard)
-* :white_check_mark: [Screencap Studio](https://screencap-studio.surge.sh/)：截图注释工具，单个 HTML 文件，零依赖，可离线使用
-* :white_check_mark: [Billcraft](https://github.com/godfengliang/billcraft)：单 HTML 文件的发票生成工具，零依赖，支持离线使用
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
