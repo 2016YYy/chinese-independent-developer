@@ -30,6 +30,20 @@
 
 ## 项目列表
 
+### 2026 年 12 月 20 号添加
+
+#### siuser小伟 - [GitHub](https://github.com/siuserxiaowei)
+* :white_check_mark: [getgiffgaff 海外手机卡工具与指南](https://getgiffgaff.com/)：英国 giffgaff 与海外手机卡独立第三方实用工具站，内置 11 款免费免登录纯本地浏览器工具（国行手机 eSIM/实体卡兼容速查、每 6 个自然月保号日历 .ics 导出、断号风险自查、英国邮编与号码格式化、漫游资费估算等），配套中英双语激活与排障文档，全部数据本地计算不上传 - [11 款免费工具](https://getgiffgaff.com/tools/)
+
+#### 江南 - [Github](https://github.com/heeziGEO)
+* :white_check_mark: [轻机 PhoneTidy](https://qingji.123wen.cn/)：免 root、免刷机，照着提示点几下，就能卸载安卓手机自带软件。每个应用都写了它是干什么的、卸了会怎样，卸了随时能恢复。Windows 版用数据线连接，另有安卓版（Android 11 及以上）。软件限时免费
+
+#### liu-cn - [GitHub](https://github.com/liu-cn)
+* :white_check_mark: [SayLater](https://saylater.qiayanai.com/)：iPhone 语音提醒工具，说一句话就能设置提醒，可选先振动，没响应时一分钟后响铃。需 iOS 26 或更高版本，暂未在中国大陆上架 - [App Store](https://apps.apple.com/app/id6845489688)
+
+#### he-le-an - [GitHub](https://github.com/he-le-an)
+* :white_check_mark: [逐单核对](https://zhudan-check.normalcob64.chatgpt.site/)：订单回款核对工具。从 Excel 或 WPS 粘贴两张表，把同一订单的分笔回款与退款合并，找出总额相同却一单少结、另一单多结的情况
+
 ### 2026 年 12 月 19 号添加
 
 #### nico - [Github](https://github.com/nico267)
