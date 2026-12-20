@@ -18,6 +18,20 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 20 号添加
 
+#### Sepzok - [Github](https://github.com/Sepzok)
+* :white_check_mark: [随造社区版](https://github.com/Sepzok/sepzok)：用自然语言制作和修改轻应用。正在开发的语音账本能把一句话拆成多笔开销，核对后再保存。Android 增强版（X）提供实验功能，装好引擎和模型后，轻应用可在运行时调用手机上的语音识别和语言模型 - [版本说明](https://github.com/Sepzok/sepzok/blob/main/pocket-system/docs/DISTRIBUTION.md#android-oss-x-sideload)
+
+#### Dekan Technologies (香港) - [GitHub](https://github.com/dekantechnologies)
+* :white_check_mark: [WebShield Pro](https://dekantechnologies.github.io/webshield-pro/)：面向 Python 与 Next.js/TypeScript 网站的白武士防 AI 黑客离线符号污点审计与全球隐私合规套件，在 OWASP BenchmarkPython (1,230 用例) 取得 #1 排名 (F1 91.3%)，纯本地零入侵检测 SQL/SSRF/RCE 漏洞、前端 Bundle 密钥泄露与裸奔 LLM 接口，一键生成 Cloudflare 防 AI WAF 规则、Nginx/Vercel 安全头与 GDPR/香港私隐条例合规报告（核心 MIT 开源，提供浏览器免费评级器） - [开源仓库](https://github.com/dekantechnologies/webshield-pro)
+* :white_check_mark: [ComplyGuard Pro](https://dekantechnologies.github.io/complyguard-pro/)：面向云端大模型与 RAG 应用的数学校验位可逆 PII 脱敏金库与欧盟 AI 法案 `OWASP CycloneDX v1.6 AI-BOM` 离线生成器，通过 `Luhn MOD-10` 银行卡、`MOD-11` 香港身份证/新加坡 NRIC 与 `ISO-7064 MOD-97` IBAN 精确同余校验，彻底消除传统正则脱敏对订单号、UUID 与毫秒时间戳高达 93.3% 的误杀损坏（600 用例基准测试 #1，`0.00%` 误报率），在本地将敏感字段替换为无损占位符发往云端 LLM 并在返回后本地 100% 还原（核心 MIT 开源，提供浏览器免费脱敏沙盒） - [开源仓库](https://github.com/dekantechnologies/complyguard-pro)
+* :white_check_mark: [AgentGuard Pro](https://dekantechnologies.github.io/agentguard-pro/)：AI 编程 Agent 离线账单优化与密钥防漏工具，纯本地 80 ms 扫描 Claude Code、Cursor、Cline 与 MCP 会话日志定位未命中缓存税与工具重试循环，自动生成 `CLAUDE.md` / `.cursorrules` 省钱补丁并通过 `PreToolUse` 钩子拦截 API Key 外泄与高危命令，提供浏览器免登录本地免费测算器（核心 MIT 开源，团队 CI 包另售） - [开源仓库](https://github.com/dekantechnologies/agentguard-pro)
+
+#### Fruit(长沙) - [Github](https://github.com/cscxigua)
+* :white_check_mark: [Fruit bot](https://www.cscxigua.com/download.html)：桌面客户端，把写作、查资料和分析表格交给不同的 Bot，用商城账号登录，余额和账单自动同步，支持 macOS 与 Windows
+
+#### HuChengSheng - [GitHub](https://github.com/HuChengSheng)
+* :white_check_mark: [rfrp](https://github.com/HuChengSheng/rfrp)：高性能内网穿透工具，用 Rust 重写 frp 核心功能，兼容模式支持与 frp 混合部署，原生模式优化传输性能与安全性，支持自动压缩、多用户管理和实时流量监控 - [中文文档](https://github.com/HuChengSheng/rfrp/blob/main/README_zh.md)
+
 #### seeyouwzy-sketch - [GitHub](https://github.com/seeyouwzy-sketch)
 * :white_check_mark: [听潮 Tingchao](https://tingchao.space.mcode.cn/)：免费开源的 Mac 菜单栏应用，等 Codex 跑测试时，当前对话的回复逐句浮在海面上，任务结束时日出，多屏只在一块屏幕显示文字，其他屏幕留给风景 - [开源仓库](https://github.com/seeyouwzy-sketch/tingchao)
 
