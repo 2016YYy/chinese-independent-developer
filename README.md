@@ -30,6 +30,14 @@
 
 ## 项目列表
 
+### 2026 年 12 月 25 号添加
+
+#### BeterXie - [GitHub](https://github.com/BeterXie)
+* :white_check_mark: [AI Price Memory](https://ai.pricememo.cn/?utm_source=cn_indie)：AI 订阅公开比价与 API 中转站实测雷达，聚合 1,055+ 店铺的 4.3 万+ 条 ChatGPT / Claude / Gemini / Cursor 实时报价并区分直充与成品号，每小时探活 35+ 中转站可用率、Prompt Cache 命中率与「鹈鹕测智」SVG，免登录可查 - [开源代码](https://github.com/BeterXie/ai_price_radar)
+
+#### bingoYB - [GitHub](https://github.com/bingoYB)
+* :white_check_mark: [仙人指路](https://nav.imbingo.top/?ref=1c7)：山水画风格的网址导航，天色随当地时间变化；收录 700 多个实用网站，每天自动检查失效链接，免费、无需注册
+
 ### 2026 年 12 月 24 号添加
 
 #### lixunemail-svg - [GitHub](https://github.com/lixunemail-svg)
