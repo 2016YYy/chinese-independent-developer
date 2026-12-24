@@ -4,6 +4,12 @@
 
 ### 2026 年 12 月 24 号添加
 
+#### Marco - [GitHub](https://github.com/ACCSCI)
+* :white_check_mark: [VibeHub](https://gamesvibe.app)：AI 网页游戏与 Web 应用分发平台，所有作品浏览器点开即玩、免下载安装，支持联机房间、云存档、创意工坊 Mod 与 CLI/Agent 一键发布 - [开发文档](https://gamesvibe.app/docs)
+
+#### Lyra Wang - [Github](https://github.com/Lyrapower)
+* :white_check_mark: [蟒行记](https://lyrapower.github.io/Lyrapower/mangxingji/)：手机上练 Python 的小游戏，看一眼代码猜输出，327 张卡的答案都用真 Python 跑过；答错的过几张会再出现，免注册，可离线 - [源码](https://github.com/Lyrapower/mangxingji)
+
 #### leontloveless - [GitHub](https://github.com/leontloveless)
 * :white_check_mark: [Battle Cats Data](https://www.battlecatsdata.com/)：免费非官方猫咪大战争敌人数据库，支持查敌人的血量、攻击力、射程、属性、出现关卡及倍率换算，当前日版 v16.0 数据
 
@@ -29,6 +35,7 @@
 #### iCodeWoods - [GitHub](https://github.com/iCodeWoodsGames)
 * :white_check_mark: [命运军团 Fate Legion](https://playgama.ai/play/bekt2bnfo3rbgc?ref=1c7)：浏览器里玩的单人肉鸽自走棋，在 Playgama 上玩，国内可以打开；不用匹配和注册，一局十几分钟；酒馆招募英雄、阵营羁绊、站位光环、Boss 战和无尽模式，像素奇幻画风，手机电脑都能玩；免费、含广告，游戏内中英等 5 种语言（Playgama 页面为英文）；像素画由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写
 * :white_check_mark: [迷你超市大亨 Mini Mart Rush](https://playgama.ai/play/anchsudu7kz6hz?ref=1c7)：浏览器里玩的超市经营游戏，在 Playgama 上玩，国内可以打开；亲手上货、收银，再雇收银员、理货员、厨师等员工把活自动化，从小摊扩建到 6 个部门的大商场，再去新城市重开；冬日集市限时活动进行中（到 1 月 6 日）；手机电脑都能玩，不用注册；免费、含广告，游戏内中英等 6 种语言（Playgama 页面为英文）；画面由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写
+* :white_check_mark: [回声档案 Echo Files](https://icodewoodsgames.github.io/echo-files/?ref=1c7)：靠听力破案的英语侦探网页游戏，国内可以打开；听证人的配音证词，抓住改变案情的那一个词（时间、否定词、改口），把录音钉到证据上结案；每句可重播、放慢，再用同一段声音听写、跟读、隔日回想；英文字幕，可开中英对照，手机电脑都能玩；第一章五个案件免费，无需注册、没有广告，进度只存在本机；第二至六章一次买断 2.99 美元，可用支付宝付款；画面和配音由 AI 生成，代码和文字由 AI 辅助编写
 
 ### 2026 年 12 月 20 号添加
 
