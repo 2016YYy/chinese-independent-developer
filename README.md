@@ -32,6 +32,48 @@
 
 ### 2026 年 12 月 25 号添加
 
+#### AIHuiKe - [Github](https://github.com/laoxiaolin)
+* :white_check_mark: [AI汇客-公司制度文档问答助手（RAG）](https://www.aihkjz.com/products/raglib)：支持离线部署的高精度本地 RAG 知识库与智能检索工具。支持 PDF、Word、Markdown 等多格式文档秒级切片与向量化，无需上传云端即可实现高准确率语义搜索与私有大模型问答，保障核心数据绝对安全
+
+#### Ethan Wood - [Northleaf Studio](https://northleafstudio.com/)
+* :white_check_mark: [CrawlRoute](https://crawlroute.com/zh/)：爬虫与数据采集工具导航，按「写代码自建爬虫 / 不写代码采集 / 给 AI 接网页数据」三类场景整理开源框架、浏览器自动化、无代码采集、抓取 API 与代理等 98 个工具与资源，可搜索、分类筛选和本地收藏，中英双语，免费无需注册
+
+#### tancheng33 - [GitHub](https://github.com/tancheng33)
+* :white_check_mark: [Tingo 听过](https://tancheng33.github.io/tingo/)：AI 会议纪要桌面应用，纪要里的时间戳点一下就能回听原话；录音和转写都在本机完成，不上传录音，支持 Windows x64 和 Apple 芯片 Mac，免费开源 - [GitHub 源码](https://github.com/tancheng33/tingo)
+
+#### qiaoke203 - [GitHub](https://github.com/qiaoke203)
+* :white_check_mark: [搜盘岛考勤表](https://soupandao.top/r/attendance-2027)：选好月份就能免费打印 15 人考勤空表，上午和下午分开记，无需登录。2027 年全年 Excel 通过夸克网盘领取，可能需要登录，站方可能获得推广收益
+
+#### zdfgu113 - [GitHub](https://github.com/zdfgu113)
+* :white_check_mark: [Keelquota 账单核对试用](https://keelquota-pilot.thanhthiet51.chatgpt.site/?lang=zh)：免费对账练习，用两轮各 12 笔模拟账单对比手动核对和工具提示下的用时、漏查与误报，无需登录或上传公司资料
+
+#### Mirai - [GitHub](https://github.com/mikuairai)
+* :white_check_mark: [挺靠谱](https://tingkaopu.com)：按任务挑 AI 工具的推荐站，收录 689 个工具（181 个国内可直连），28 个常见任务各给首选和备选，标明收费与国内能否直接打开，免登录免费浏览
+
+#### jordanxjason08-ironman - [GitHub](https://github.com/jordanxjason08-ironman)
+* :white_check_mark: [黑客松日历](https://hackathon.51winwin.com/)：中文黑客松赛事目录，可筛选国内和全球线上比赛，查看报名截止日、作品提交时间及官方入口，免费浏览无需注册 - [GitHub 源码](https://github.com/jordanxjason08-ironman/Hackathon)
+
+#### rgsix - [GitHub](https://github.com/rgsix)
+* :white_check_mark: [窗渡 PaneFerry](https://rgsix.github.io/pane-ferry/)：局域网远程应用工具，在 Mac、Windows 和 Ubuntu 之间单独操作另一台电脑上已打开的应用窗口，断开后程序仍在原机运行 - [更多介绍](https://github.com/rgsix/pane-ferry)
+
+#### Volta - [Github](https://github.com/VOLTASerena)
+* :white_check_mark: [Miracle Tools](https://miracletools.studio/free/)：自由职业者与跨境卖家的免费在线工具站，定金比例、逾期滞纳金、1688 采购到岸成本等 9 个计算器与催款话术打开即用、免注册，另有可选的付费模板包
+
+#### ijuaner(芜湖) - [GitHub](https://github.com/ijuaner)
+* :white_check_mark: [标检通 BidCheck](https://bid.newidea.top)：政采与工程标书交标前防废标自查工具，核对报价大小写与分项算术、旧模板残留、暗标作者与修订痕迹，免费版在浏览器本机直接跑无需注册也不上传文件，完整六项深度体检按次 ¥49 起 - [开源清单与离线脚本](https://github.com/ijuaner/bid-rejection-checklist-kit)
+
+#### Funovate - [GitHub](https://github.com/Funovate)
+* :white_check_mark: [NeverUpload](https://neverupload.ai/zh)：免费 AI 工具，文件从不上传。在浏览器里转换、剪切音视频，把录音转成文字和字幕，给 PDF 和图片打码，去掉照片里的位置等信息；处理完一个文件后断网也能接着用，单个文件不用注册
+
+#### witte - [GitHub](https://github.com/witttpeter)
+* :white_check_mark: [Looksmax Scale](https://looksmaxscale.com)：面向普通用户的面部几何比例测量网站，通过 478 个面部关键点与固定公式计算协调度、对称性、眼部区域和下颌比例，同一张照片每次得分一致并给出原始比值，免费扫描直接在浏览器本地完成
+
+#### 溯元见理 - [GitHub](https://github.com/xiaoli1115)
+* :white_check_mark: [SciPlot Pro](https://lz1115-sciplot-pro.static.hf.space)：科研作图网站，上传 Excel/CSV 即可画多组统计图、酶动力学曲线、火山图和聚类热图，浏览器本地处理，无需注册
+
+#### 贺洋 - [GitHub](https://github.com/a3152557994-ship-it)
+* :white_check_mark: [点练 ClickDrill](https://wang-builds.github.io/clickdrill/#zh)：软件操作练习工具，框选截图就能做成离线练习，收回学员自愿分享的记录，找出常点错的步骤单独补练，免费免登录 - [更多介绍](https://github.com/wang-builds/clickdrill)
+
 #### Fann Hoo - [Github](https://github.com/hufanexplore)
 * :white_check_mark: [ProfitSearcher](https://www.profitsearcher.com/zh)：网站和 App 调研工具，对照同类产品的公开标价和套餐限制，从案例里找出一个值得先问潜在客户的问题
 * :white_check_mark: [Trusty Calculator](https://trustycalculator.com/zh-cn)：日常计算器合集，比如一件商品打八折再加税，折扣、税额和实付金额分开列，还能核对公式
@@ -1363,6 +1405,7 @@
 #### 海拔供应链团队 - [Github](https://github.com/KJAI123)
 * :white_check_mark: [众筹发货成本计算器](https://hbgsc.com/guides/kickstarter-us-fulfillment/)：给准备向美国支持者发货的众筹团队用，同一批订单下输入两条路线的固定费用、每单费用和可发单量，比较中国直发与美国仓派送的总成本和每单均摊，打开网页免费试算、无需注册
 * :white_check_mark: [众筹首批交仓对账工具](https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch)：给 Kickstarter 实物项目做发货对账，填入同一时点的六个订单数，算出待放行、待拣配、待承运商接收和暂缓各有几单，无需上传订单明细
+* :white_check_mark: [美国退货翻新成本计算器](https://hbgsc.com/guides/returns-refurbishment-costs/#returns-comparison)：给跨境卖家和众筹硬件团队用，填入同一批退件的预计回款、工时费、配件费和运费，比较直接分级与翻新后的净回收，附 20 台设备试修算例，无需注册或上传订单
 
 ### 2026 年 12 月 4 号添加
 
@@ -3703,47 +3746,6 @@
 
 #### zeroXu1 - [Github](https://github.com/zeroXu1)
 * :white_check_mark: [HTMLShare](https://hosthtmlfile.com/)：将静态 HTML 发布为可分享的预览链接，方便快速分享和评审原型页面，无需 Git、生产部署和注册账号
-
-### 2026 年 9 月 3 号添加
-
-#### Seagnson - [Github](https://github.com/seagnson)
-* :white_check_mark: [RGB TO CMYK](https://rgbtocmyk.net/)：基于印刷行业专业色彩转换引擎设计的 RGB 转 CMYK 在线工具，支持内置及自定义 ICC 配置文件，实现无与伦比的色彩保真度
-
-#### CoderLim(北京) - [Github](https://github.com/CoderLim)
-* :white_check_mark: [Video Text Remover](https://videotextremover.org/)：AI 视频文字擦除工具，去除视频中的文字、字幕和说明文字
-
-#### dong13 - [Github](https://github.com/dong13yu)
-* :white_check_mark: [PicEditor](https://piceditor.org/)：AI 图片编辑和生成工具，用自然语言换背景、移除物体、修改图片文字或生成新图，首次使用无需注册
-
-#### CH0918 - [Github](https://github.com/CH0918)
-* :white_check_mark: [YourArt](https://yourart.app)：AI 设计 Agent 工作台，在同一空间调用主流图片和视频模型，生成、编辑素材并在无限画布编排工作流；按量付费，无需订阅
-
-#### 蝉息 - [Github](https://github.com/wh000wh000)
-* :white_check_mark: [cc8.cc](https://www.cc8.cc/zh)：面向独立开发者、网站和 App 的公开 C 位竞价曝光榜：¥1 起，金额决定名次，每日北京时间 0 点在榜金额重置为 ¥1，条目不撤下，追平即可占位
-
-### 2026 年 9 月 2 号添加
-
-#### edenSu - [Github](https://github.com/edenSu-git)
-* :white_check_mark: [unblurry](https://unblurry.tools)：AI 照片去模糊工具，处理失焦、抖动与低分辨率造成的画质损失，另有锐化、降噪和老照片修复；免注册免费试 2 次，按次购买 credit，不订阅
-
-#### JeremyGDM - [Github](https://github.com/JeremyGDM)
-* :white_check_mark: [Lunalisa](https://luna-lisa.art)：面向产品团队的 AI 视觉工作台，用提示词和获许可的参考图生成、迭代产品视觉素材
-
-#### Linky-AIinlink - [Github](https://github.com/Linky-AIinlink)
-* :white_check_mark: [BulkCerts](https://bulkcerts.com/)：批量证书生成器，上传 Excel 或 CSV 列表、选择模板，即可为每位收件人生成个性化的 PDF 或 PNG 证书
-
-#### ooklwq(成都) - [Github](https://github.com/ooklwq)
-* :white_check_mark: [StitchCraft](https://crossstitchpatternmaker.app/)：十字绣图纸生成器（免费），照片拖进浏览器几秒变成可绣的 DMC 图纸，454 色自动匹配色号、算好每种线买几绞，导出 PDF 直接打印；无需注册、照片不上传服务器，可选 AI 重绘，支持中文界面 - [更多介绍](https://github.com/ooklwq/cross-stitch-pattern-maker)
-
-#### Cairne - [Github](https://github.com/cairne)
-* :white_check_mark: [Image3D AI](https://www.aiimageto3d.com/)：AI 图片转 3D 模型平台，集成 Tripo、Meshy、Hunyuan、Pixal3D 等多个 3D 生成模型，并提供 AI 贴图、Retopology、UV 展开和模型组件分离工具，从图片生成到 3D 后处理可在一个平台完成
-
-#### haihiaen - [Github](https://github.com/haihiaen)
-* :white_check_mark: [PdfCompare](https://pdfcompare.app/)：免费免登录的在线 PDF 对比与文本转换工具，基于浏览器 WebAssembly 纯本地运行，毫秒级词级红绿高亮差异与图纸图层叠图对比，文档数据 100% 零上传云端，零泄露风险 - [开源仓库](https://github.com/haihiaen/pdf-compare)  
-
-#### Dashu
-* :white_check_mark: [XiuStore](https://store.xiu.ai/zh/)：AI 订阅和数字服务商城，商品页公开价格、交付方式、有效期、质保和售后，付款后可在订单中找到对应交付入口
-  
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
