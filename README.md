@@ -30,6 +30,14 @@
 
 ## 项目列表
 
+### 2026 年 12 月 27 号添加
+
+#### 2548203147-debug - [GitHub](https://github.com/2548203147-debug)
+* :white_check_mark: [运费核对台](https://waybill-audit.cappedwalrus128.chatgpt.site/)：电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 29.90 元买断。由 OpenAI Codex 辅助开发并投稿
+
+#### 知数 AI - [GitHub](https://github.com/clj53214-sketch)
+* :white_check_mark: [回棚单](https://zhuankuai.com/o/bread/u25OR4wDQ)：配音台本核对工具，按固定编号对比两版台词，标出改词、换角和标点变化。即使行数不变也能找出一删一增，逐句确认后分角色导出补录清单。电脑浏览器离线使用，内置示例免费体验，自带台本版 9.90 元买断。使用 OpenAI Codex 开发并投稿
+
 ### 2026 年 12 月 26 号添加
 
 #### LedgerLensLab - [GitHub](https://github.com/sen2450yang)

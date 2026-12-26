@@ -2,6 +2,11 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 27 号添加
+
+#### limengfanqq - [GitHub](https://github.com/limengfanqq)
+* :white_check_mark: [叙场 Inkstage](https://limengfanqq.github.io/inkstage-demo/)：三篇可以自己选路的中文短故事，共十二个结局，读到一半也能换配色、调字号或回到上一个选择 - [更多介绍](https://github.com/limengfanqq/inkstage-demo#readme)
+
 ### 2026 年 12 月 26 号添加
 
 #### LedgerLensLab - [GitHub](https://github.com/sen2450yang)
