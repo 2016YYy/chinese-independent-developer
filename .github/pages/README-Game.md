@@ -4,6 +4,16 @@
 
 ### 2026 年 12 月 26 号添加
 
+#### 犀利豆 - [Github](https://github.com/diaozxin007)
+* :white_check_mark: [Bookillion](https://bookillion.app/)：英文文学问答游戏，每天 7 道题，每题 25 秒，按提示填写书名或角色名，答案越少见，火箭飞得越远，支持无限练习（免费）
+
+#### Utopia - [GitHub](https://github.com/yiqin-CodeWizard)
+* :white_check_mark: [Fire Talk with Me](https://firetalk.utopia-ft.com/)：灵感来自 David Lynch《Twin Peaks》（《双峰》）中的 Red Room。用一部手机轮流录音、模仿倒放，再听还原音猜原句。支持中英文，也能发链接挑战好友
+
+#### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
+* :white_check_mark: [万物工坊](https://shengtenghou4-star.github.io/matter-workshop/)：在像素世界里用 86 种材料做实验，挖开山坡让湖水改道，观察水、热和电如何传播 - [演示](https://shengtenghou4-star.github.io/stories/sandbox-zh.html)
+* :white_check_mark: [云岬飞行](https://shengtenghou4-cape-flight.static.hf.space/)：用键盘飞过海湾的五个光环并降落，也可以切换自动驾驶练习进场 - [源码和离线版](https://github.com/shengtenghou4-star/cape-flight)
+
 #### dustss - [GitHub](https://github.com/dustss)
 * :white_check_mark: [鹿途桌游](https://climbing.dusts.me/party/)：中文在线桌游平台，可以约好友开房联机，也可以一个人和电脑玩
 
@@ -43,7 +53,7 @@
 ### 2026 年 12 月 23 号添加
 
 #### gpt63games - [GitHub](https://github.com/gpt63games)
-* :white_check_mark: [GPT-6.3 游戏合集](https://gpt63games.pages.dev/)：83 款 AI 浏览器游戏精选，全部站内直接玩、免费无需注册，手机电脑都能打开
+* :white_check_mark: [GPT-6.3 游戏合集](https://gpt63games.pages.dev/)：精选 90 款用 GPT-6.3 做的浏览器游戏，全部站内自托管点开直接玩、免费无需注册，手机刷流 27 款
 
 #### Feivora - [GitHub](https://github.com/feivora)
 * :white_check_mark: [刚落地](https://esim.feivora.com/play/?ref=1c7)：每日猜目的地小游戏，看插座、时差和 10GB 流量价格，六次机会猜手机落在哪；每天一题，免费免登录；由旅行 eSIM 店 Feivora 制作，AI 协助开发
