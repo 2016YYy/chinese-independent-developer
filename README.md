@@ -30,7 +30,36 @@
 
 ## 项目列表
 
+### 2026 年 12 月 27 号添加
+
+#### 2548203147-debug - [GitHub](https://github.com/2548203147-debug)
+* :white_check_mark: [运费核对台](https://waybill-audit.cappedwalrus128.chatgpt.site/)：电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 29.90 元买断。由 OpenAI Codex 辅助开发并投稿
+
+#### 知数 AI - [GitHub](https://github.com/clj53214-sketch)
+* :white_check_mark: [回棚单](https://zhuankuai.com/o/bread/u25OR4wDQ)：配音台本核对工具，按固定编号对比两版台词，标出改词、换角和标点变化。即使行数不变也能找出一删一增，逐句确认后分角色导出补录清单。电脑浏览器离线使用，内置示例免费体验，自带台本版 9.90 元买断。使用 OpenAI Codex 开发并投稿
+
 ### 2026 年 12 月 26 号添加
+
+#### LedgerLensLab - [GitHub](https://github.com/sen2450yang)
+* :white_check_mark: [MatchSheet](https://sen2450yang.github.io/matchsheet-local/)：在浏览器里按编号核对两份 CSV，点开差异就能查回原表行号。自带两边合计都是 388.50 元却有 4 个编号对不上的样例。免注册、免费，可下载单文件离线用，另有付费批量版。用 OpenAI Codex 开发并投稿 - [更多介绍](https://github.com/sen2450yang/matchsheet-local)
+
+#### ringer520 - [GitHub](https://github.com/ringer520)
+* :white_check_mark: [小聚AA账本](https://ringer520.github.io/xiaoju-aa-ledger/)：免登录聚餐出游 AA 记账微信小程序，支持按金额分摊、拼单满减按比例折算、AI 小票识图、多账本跨局互抵与锯齿票据对账长图，永久免费无需注册 - [产品主页与截图](https://github.com/ringer520/xiaoju-aa-ledger)
+
+#### xpanagix - [GitHub](https://github.com/xpanagix)
+* :white_check_mark: [Star Bot](https://github.com/xpanagix/harness-bot)：把几个 AI 拉进一个群开圆桌讨论，有人查资料、有人写代码、有人挑毛病，最后自动汇总成报告；支持宠物外观与人设长期记忆、定时任务自动把结果推到手机。Flutter + FastAPI 开发，安卓开源（MIT），填入自己的模型 API Key 即可用
+
+#### snail - [GitHub](https://github.com/snaillu)
+* :white_check_mark: [水景集（AquaFolio）](https://www.ibenkuo.com/pc)：在线水族箱规划工具，提供 3D 布局、物种资料和水族指南
+
+#### ifer47 - [GitHub](https://github.com/ifer47)
+* :white_check_mark: [MarkerOn](https://markeron.cn/)：共享屏幕讲课时，直接在网页上圈出重点，按 X 保留圈画并继续操作网页。支持 Windows 和 macOS，免费开源 - [更多介绍](https://github.com/ifer47/markeron)
+
+#### zfz-star - [GitHub](https://github.com/zfz-star)
+* :white_check_mark: [箱算簿](https://xiangsuanbu.joviallobster1024.chatgpt.site/)：装箱报价工具，输入商品尺寸、重量和件数，按纸箱内外尺寸与限重组合选箱，逐箱比较运费和包材费，生成不含成本的客户报价。单品免费免登录，本地计算，另有付费离线批量版（AI 辅助开发）
+
+#### xiba778-cell - [GitHub](https://github.com/xiba778-cell)
+* :white_check_mark: [小炉账](https://zhuankuai.com/o/bread/u8V6Y9Pyp)：私房烘焙团单离线工具，按配方与库存算出要买几包原料，区分采购支出和实际耗用，导出不含成本的客户报价图。电脑端买断 6.90 元，Codex 协助开发与投稿
 
 #### huanghe0932-rgb - [Github](https://github.com/huanghe0932-rgb)
 * :white_check_mark: [Superstorm 字幕](https://huanghe0932-rgb.github.io/superstorm-subtitle/)：在浏览器本地将起点对齐的中英文 LRC 和 SRT 合成双语字幕，去重、修剪重叠并导出 SRT - [更多介绍](https://github.com/huanghe0932-rgb/superstorm-subtitle)
@@ -204,6 +233,8 @@
 #### mic-david - [Github](https://github.com/mic-david)
 * :white_check_mark: [ExportFerry Desk](https://exportferry.com/)：Zoho Desk 备份阅读器，在本机按工单 ID 合并分散在多份 CSV 里的公开回复，标出行数对不上的工单，免费试读，完整版买断 39 美元（适用税另计）
 * :white_check_mark: [ExportFerry Bills](https://exportferry.com/odoo-vendor-bill-pdfs/#zh)：Odoo 采购账单附件导出工具，用同一份备份里的 dump.sql 和 filestore 找到已过账账单直接关联的 PDF，按公司、供应商和账单分开保存同名文件，免费试查，批量导出买断 19 美元（适用税另计）
+* :white_check_mark: [ExportFerry Conversations](https://exportferry.com/osticket-export-replies/#zh)：osTicket 工单对话导出工具，在本机从 SQL 备份提取来信和回复，按消息导出 CSV 或按工单导出 JSONL，不含附件。免费导出最早两张符合条件的工单，批量版一次性 12 美元（适用税另计）
+* :white_check_mark: [ExportFerry Vendor](https://exportferry.com/vendor-bill-file-matching/#zh)：采购发票原件核对工具，用账单 CSV 和 PDF 目录，或用 ERPNext 15 或 16 的同批备份，在本机按路径区分不同供应商的同名 PDF。免费预览清单前三条，批量版一次性 29 美元（适用税另计）
 
 #### weiyuan zhou - [GitHub](https://github.com/zhouweiyuan51-spec)
 * :white_check_mark: [HiHD](https://hihd.io/)：在线 AI 视觉创作工具，可根据上传的商品参考图生成商品摄影图、服装模特图和短视频，并保持商品外形与标签一致；同时支持图生视频、PNG 背景移除和文生图；适合电商卖家、品牌方与营销人员快速制作风格统一的商品视觉素材；英文界面，订阅制，Starter 每月 8.90 美元起（含 400 积分）
@@ -3627,74 +3658,6 @@
 
 #### DDTer - [Github](https://github.com/DDTer)
 * :white_check_mark: [NeatCompress](https://yasuo.app)：音视频、PDF 和图片的批量压缩工具，用 WebCodecs 硬件加速与 WASM 双引擎在本地处理，文件不上传服务器；支持指定目标大小（微信 25MB/100MB、Discord 10MB/50MB 等）、无损合并、裁剪与转 GIF - [国际站](https://neatcompress.com)
-
-
-### 2026 年 9 月 19 号添加
-
-#### littlePig-zzf - [Github](https://github.com/littlePig-zzf)
-* :white_check_mark: [ImageToImageAI](https://image-to-image-ai.app)：AI 图生图工具，上传图片并用一句话描述修改需求，即可生成产品图、室内设计、人像、贴纸等新图片；支持 GPT Image 2、Nano Banana 2、Nano Banana Pro 模型，中英双语，可免费试用
-
-#### Jonie - [Github](https://github.com/estromeglovettgen-coder)
-* :white_check_mark: [Musuw](https://musuw.com/zh)：AI 知识库，把文档、网页和笔记整理成带引用的问答、Wiki 与知识图谱，方便回到原文核对 - [实际演示](https://musuw.com/zh/guides/citation-checks)
-
-#### Merrick - [Github](https://github.com/shi891018)
-* :white_check_mark: [Unit Converter for Science](https://www.unitconv.top)：面向科研、工程与教育的免费多语言单位换算工具，提供公式、换算因子和逐步推导，覆盖 11 类单位
-
-#### Aiyi - [Github](https://github.com/XQ0820)
-* :white_check_mark: [Color Season AI](https://colorseasonai.com)：AI 个人色彩季型分析工具，上传一张自拍即得 12 季型判定与专属色板，附带发型、发色、妆容试戴和脸型识别，免费无需注册 - [方法说明](https://colorseasonai.com/dashboard) - [Chrome 插件](https://colorseasonai.com/color-season-chrome-extension)
-* :white_check_mark: [Random Animal Generator](https://randomanimalgen.com/)：随机动物混搭生成器，把真实动物的 11 个身体部位随机拼成虚构生物，可锁定喜欢的部位只换其余、按可爱/恐怖/神话等主题预设生成，自动起名并给出 AI 绘画提示词，每天免费 AI 出图，无需注册
-
-#### weidacn - [Github](https://github.com/weidacn)
-* :white_check_mark: [Jev AI](https://jev-ai.pro)：TypeSafe System One 模型的在线体验，对任意文本提是非题、选择题和评分题，直接返回校准过的概率与置信度，同一模型也可用 API key 调用
-
-### 2026 年 9 月 18 号添加
-
-#### 0xhappyboy - [Github](https://github.com/0xhappyboy)
-* :white_check_mark: [SoulCut](https://soulcut-art.vercel.app/)：为每一帧画面注入灵魂的非线性视频编辑系统，免费使用，内置 15 种滤镜、78 种视觉特效、26 种转场，支持多机位渲染与音视频同轨编辑 - [GitHub 仓库](https://github.com/0xhappyboy/SoulCut) - [下载（Windows/macOS/Linux）](https://github.com/0xhappyboy/SoulCut/releases/latest)
-
-### 2026 年 9 月 17 号添加
-
-#### chyf(广州) - [Github](https://github.com/chyf)
-* :white_check_mark: [人人都是OPC](https://opcwiki.net/)：一人公司（OPC）中文知识库，聚合创业案例、变现教程、工具推荐、政策解读与开源项目
-
-#### Wesley - [Github](https://github.com/westlinkin)
-* :white_check_mark: [PlayIQ](https://theplayiq.com)：用 AI 帮橄榄球教练自动分析比赛录像，识别阵型与跑位，战术板与录像同步播放，自动生成球探报告
-
-#### Selenium39(广州) - [Github](https://github.com/Selenium39)
-* :white_check_mark: [iloveepub](https://iloveepub.com)：浏览器 EPUB 工具（免费），支持压缩、合并、拆分与转换，文件全部在设备本地处理，绝不上传
-
-### 2026 年 9 月 15 号添加
-
-#### lizhongyue248 - [Github](https://github.com/lizhongyue248)
-* :white_check_mark: [云播切片](https://live.zyue.wiki/)：全自动直播录制、归档与切片平台，开播自动录。市面上唯一一款支持录制弹幕、录制礼物特效和直播间界面完整画面的云平台，云端实时监控与分段保存，方便直播复盘、高清 1080p 直播切片与素材剪辑
-
-#### xulovemin - [Github](https://github.com/xulovemin)
-* :white_check_mark: [PICWALL](https://picwall.dpdns.org)：AI 图片与视频提示词库，按作品、媒体类型与风格标签浏览灵感
-
-#### 0xhappyboy - [Github](https://github.com/0xhappyboy)
-* :white_check_mark: [hippoxOS](https://hippoxos.vercel.app/)：真正意义上的 LLM 操作系统，内置 6 个子系统，统一由自然语言控制：通用对话计算机控制系统、完整的视频编辑系统（自研 NLE 引擎）、金融数据分析系统、地理信息系统、代码编辑系统、3D 沙盒系统 - [GitHub 仓库](https://github.com/HippoxHQ/hippoxOS)
-
-### 2026 年 9 月 14 号添加
-
-#### fffffrost - [Github](https://github.com/fffffrost)
-* :white_check_mark: [小麦 Mika](https://mktskill.com/)：AI 营销工作台，提交目标和材料，生成竞品研究、内容文稿或执行方案，支持查看进度、修订和导出
-
-#### wuzhaohui - [Github](https://github.com/WuZhaohui1993)
-* :white_check_mark: [Excel 表格工具](http://43.156.229.191:3001/)：浏览器端 Excel/PDF 数据处理工具，上传多个来源后配置字段匹配、预览组合结果并导出新的工作簿 - [GitHub 仓库](https://github.com/WuZhaohui1993/excel-composer-public)
-
-#### tidelink88 - [Github](https://github.com/tidelink88)
-* :white_check_mark: [TideLink](https://tidelink.xyz)：已有 OpenAI SDK 代码无需改动，一个 API key 即可调用 GLM/Qwen/DeepSeek/Hunyuan/Doubao 多家国产大模型；网关自动故障转移，免信用卡免费起步 - [更多介绍](https://github.com/tidelink88/tidelink-opensource)
-
-### 2026 年 9 月 13 号添加
-
-#### Lucas-CX - [Github](https://github.com/Lucas-CX)
-* :white_check_mark: [Image to ASCII](https://imagetoascii.art/)：图片转 ASCII 字符画工具，免费无需注册，图片在浏览器本地处理；可调整字符样式、细节和颜色，复制文本或 Markdown，导出 TXT、PNG、SVG 等格式，用于 README、聊天字符画和复古封面
-
-#### SKYCHENV - [Github](https://github.com/SKYCHENV)
-* :white_check_mark: [剪蛋 Jiandan](https://www.jiandan.qd.je/)：Windows 截图导入辅助工具，将剪贴板图片通过 Ctrl+V 送进剪映专业版，减少另存图片和查找文件；首次需邮箱验证码登录，图片本地处理不上传 - [更多介绍](https://github.com/SKYCHENV/Jiandan)
-
-#### hwlvipone - [Github](https://github.com/hwlvipone)
-* :white_check_mark: [pet memorial portrait](https://aipetmemorialportrait.com/)：宠物纪念海报生成器
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 

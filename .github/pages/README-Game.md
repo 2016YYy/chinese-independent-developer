@@ -2,7 +2,18 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 27 号添加
+
+#### limengfanqq - [GitHub](https://github.com/limengfanqq)
+* :white_check_mark: [叙场 Inkstage](https://limengfanqq.github.io/inkstage-demo/)：三篇可以自己选路的中文短故事，共十二个结局，读到一半也能换配色、调字号或回到上一个选择 - [更多介绍](https://github.com/limengfanqq/inkstage-demo#readme)
+
 ### 2026 年 12 月 26 号添加
+
+#### LedgerLensLab - [GitHub](https://github.com/sen2450yang)
+* :white_check_mark: [夜市换班](https://sen2450yang.github.io/night-market-memory/)：在十二个摊位里找出熄灯后换掉的货品、猜卷帘后的物件、按顺序记住亮牌路线。三道单人挑战免费，手机浏览器可直接玩，无需注册。另有独立的付费团队活动版。用 OpenAI Codex 开发并投稿 - [更多介绍](https://github.com/sen2450yang/night-market-memory)
+
+#### bartender - [Github](https://github.com/thedogb)
+* :white_check_mark: [PlayRetroHub](https://playretrohub.com/)：在浏览器里免费游玩 14,000+ 款经典复古游戏（NES、SNES、GBA、Mega Drive、Game Boy、N64 等），无需下载或注册，支持存档与双人游玩
 
 #### 犀利豆 - [Github](https://github.com/diaozxin007)
 * :white_check_mark: [Bookillion](https://bookillion.app/)：英文文学问答游戏，每天 7 道题，每题 25 秒，按提示填写书名或角色名，答案越少见，火箭飞得越远，支持无限练习（免费）
