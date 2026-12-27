@@ -18,6 +18,14 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 27 号添加
 
+#### MiraPhase - [GitHub](https://github.com/MiraPhase)
+* :white_check_mark: [ResumeLens](https://resumelens.xstephenmoody1982x.chatgpt.site/)：Codex 长会话用量自查工具，在浏览器本地读取一条 JSONL，按未缓存输入量找出续聊后命中率骤降的请求，免费版无需登录、可断网运行 - [单文件下载与统计口径](https://github.com/MiraPhase/ResumeLens)
+
+### 2026 年 12 月 27 号添加
+
+#### ppppww - [GitHub](https://github.com/ppppww)
+* :white_check_mark: [绿光 Relay Check](https://github.com/ppppww/greenlight-relay-check)：零依赖 Node.js 命令行工具，从脱敏记录里找出 HTTP 200 却没有正文的请求，离线计算有效回复率、中位延迟和 P95，附 8 条可复算样例 - [在线成功率计算器](https://apijiance.com/topics/ai-api-availability-test.html#tool)
+
 #### Maffiay - [GitHub](https://github.com/Maffiay)
 * :white_check_mark: [AgentTraceLab](https://maffiay.github.io/agent-tracelab/)：零依赖 Node.js 24 AI Agent 可观测性基准与故障复现工具，复现死循环重复扣款、提示注入等 5 类静默生产故障，内置 Sentry `gen_ai.*` / OpenTelemetry OTLP 追踪导出与 5 套确定性运行时护栏，MIT 开源免费 - [开源仓库](https://github.com/Maffiay/agent-tracelab)
 * :white_check_mark: [MetricGuard](https://github.com/Maffiay/metricguard)：零依赖离线可观测性 FinOps 静态检查 CLI（v1.1.0），在 PR 合入前扫描 OpenTelemetry、Prometheus、Datadog、CloudWatch 与 Sentry 的 16 类高基数标签爆炸隐患并估算月度账单冲击，支持 SARIF 输出，MIT 开源
@@ -96,6 +104,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### stillcuriouscat - [GitHub](https://github.com/stillcuriouscat), [博客](https://stillcuriouscat.com)
 * :white_check_mark: [orchplay](https://github.com/stillcuriouscat/orchplay)：编程 agent 的总管，让一个 Claude Code 替你管其他 Claude Code、Codex 和 omp，派活、收结果，要你决定的事在 Slack 上用编号问你，手机上一行字就能回；开源免费，需要 Linux 和 Herdr TUI - [更多介绍](https://stillcuriouscat.com/orchplay/)
+* :white_check_mark: [VoType](https://github.com/stillcuriouscat/votype)：Linux 离线语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，中英文可以混着说；开源免费，用命令行安装，支持 Ubuntu 22.04/24.04 的 Xorg 登录（不支持 Wayland）
 
 #### Fruit(长沙) - [Github](https://github.com/cscxigua)
 * :white_check_mark: [水果 AI 中转站](https://www.cscxigua.com/pricing.html)：大模型 API 中转站，OpenAI 兼容，一个 Key 调 Claude、GPT、Gemini、DeepSeek；预付按量计费、余额不过期，充值 ¥6.8 / ¥34 / ¥68 / ¥136 / ¥340 五档（¥6.8 = $1），新注册不赠送额度
