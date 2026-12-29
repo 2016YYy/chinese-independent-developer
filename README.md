@@ -30,6 +30,23 @@
 
 ## 项目列表
 
+### 2026 年 12 月 29 号添加
+
+#### Titanicccc - [GitHub](https://github.com/Titanicccc)
+* :white_check_mark: [Face Harmony Lab](https://faceharmonylab.com/)：纯浏览器本地运行的 478 特征点面部比例与对称度分析工具（WebAssembly 驱动，偏航/俯仰/滚转 3D 姿态与镜头畸变校准），输出黄金比例、三庭五眼、对称性与可选 PSL 1-8 几何参考分，全站零真人照片上传（基础检测永久免费不限量、免登录）
+
+#### Muse AI Video Labs
+* :white_check_mark: [Muse AI Video](https://museaivideo.com/)：Meta Muse Video 发布指南，追踪模型更新、讲解原生音频提示词，并提供带已上线模型清单的 AI 视频草稿工具，免费公开上线
+
+#### CerealAxis - [GitHub](https://github.com/CerealAxis)
+* :white_check_mark: [Nola Translator](https://github.com/CerealAxis/Nola-Translator)：开源实时翻译软件，将电脑音频转为双语字幕，支持会议口译、游戏和屏幕翻译，可配置本地或云端模型，Windows x64 核心功能免费 - [功能演示](https://github.com/CerealAxis/Nola-Translator/blob/v1.3.2/README.zh-CN.md)
+
+#### Kabe 团队
+* :white_check_mark: [Kabe](https://apps.apple.com/cn/app/id6763714399)：骚扰电话总换尾号？输入开头几位，一条规则最多拦下 10 万个号码，还能过滤诈骗短信，这两项永久免费、无广告（iPhone） - [更多介绍](https://kabe-app.com/index-zh.html)
+
+#### 贺洋 - [Github](https://github.com/a3152557994-ship-it)
+* :white_check_mark: [剪字 CutWord](https://wang-builds.github.io/cutword/sync.html#zh)：双语字幕校时工具，视频剪好后导入保留片段 CSV 和两轨原字幕，自动重排时间，跨剪口的半句话留给你核对，免费免登录 - [更多介绍](https://github.com/wang-builds/cutword)
+
 ### 2026 年 12 月 28 号添加
 
 #### will21133 - [GitHub](https://github.com/will21133)
@@ -3612,23 +3629,6 @@
 
 #### zeroXu1 - [Github](https://github.com/zeroXu1)
 * :white_check_mark: [Translate Picture](https://translate-picture.com/)：图片文字翻译工具，上传产品图并选择目标语言，即可生成文字被替换掉的新图，用来做产品图的本地化 — 支持 JPG / PNG / WebP，单张最大 8 MB，结果图长边约 1000 ~ 1900 像素；每个网络每天限 8 张，处理在浏览器标签页内完成，刷新即清除
-
-### 2026 年 10 月 11 号添加
-
-#### Jamailar - [Github](https://github.com/Jamailar)
-* :white_check_mark: [Beav](https://beav.pro/)：为不同社媒账号分别整理素材、稿件和长期偏好，让 AI 检索引用资料并辅助写稿；复用带文字变量和参考图的模板，为小红书等平台制作不同选题的图文 — 本地优先 AI 社媒工作台，素材库定位类似面向社媒和 AI 的 Eagle - [更多介绍](https://github.com/Jamailar/Beav#readme)
-
-#### ouy35521-beep - [Github](https://github.com/ouy35521-beep)
-* :white_check_mark: [AI Burning Bridges](https://aiburningbridges.app)：上传一张人物或角色图片，即可让图中主体出演内置 Drake「Burning Bridges」派对场景的舞蹈视频，模板自带表演动作、场景与配乐；生成前可预览参考表演、选择视频时长并查看扣费，完成后可下载带配乐的 MP4，手机与电脑浏览器都能用 — 可选 Seedance 2.0 Fast / 2.0 / 2.5 三档生成模型（每 12 秒视频分别 17 / 20 / 37 积分），积分包一次性购买、无需订阅；目前仅内置固定表演模板，不支持自定义动作、场景或音乐
-
-#### hwlvipone - [Github](https://github.com/hwlvipone)
-* :white_check_mark: [AI Rumpelstiltskin](https://airumpelstiltskin.io/)：AI 踮脚舞视频生成器，上传一张人物照片（可选第二张用于少女角色）即可生成固定的 9 秒 16:9 横屏视频，支持 480P / 720P / 1080P，无需编写提示词 — 按积分计费（480P 每秒 5 积分、720P 11 积分、1080P 25 积分），$9.99 起一次性付费，无需订阅
-
-#### Peaceful-World-X(北京) - [Github](https://github.com/Peaceful-World-X)
-* :white_check_mark: [ArXiv Hub · 论桥](https://arxivhub.github.io/)：输入 arXiv ID 或论文链接，集中跳转到原文、翻译、摘要、代码、引用与学术讨论等常用工具，免去反复复制标题或切换网站；另提供油猴脚本，可在 arXiv 论文页直接调用快捷入口 — 免费开源网页工具 - [源码](https://github.com/Peaceful-World-X/ArXivHub)
-
-#### pbhhdf - [Github](https://github.com/pbhhdf)
-* :white_check_mark: [KAI · 开gptAI](https://kaigpt.ai/)：ChatGPT 会员人民币代开服务，可选 Plus、Pro100、Pro200、Pro500 四档，支付宝扫码下单后凭卡密在 kaigpt.pro 兑换页提交一次 ChatGPT Session 自动开通，不索取账号密码或验证码；凭订单号加下单联系方式查询进度，失败订单进人工复核、原路退款；另有免费的 Plus / Pro 套餐选择器；独立第三方，非 OpenAI 官方 - [更多介绍](https://kaigpt.ai/guide/purchase-and-track)
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 

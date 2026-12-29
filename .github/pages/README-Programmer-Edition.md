@@ -16,6 +16,17 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 29 号添加
+
+#### kyle641320 - [GitHub](https://github.com/kyle641320)
+* :white_check_mark: [TMF（True Memory Fragments）](https://github.com/kyle641320/true-memory-fragments)：开源的 AI 编程辅助工具，OpenClaw 插件能在写入前指出读过的依赖源码哪里变了，让助手先重读，再决定是否改稿。另提供本地 MCP 检索 - [中文演示](https://github.com/kyle641320/true-memory-fragments/blob/master/README.zh-CN.md)
+
+#### Quei
+* :white_check_mark: [QuoteMem](https://quotemem.github.io/QuoteMem/zh/)：本地记忆工具，让 Claude Code 和 Codex 共用记忆，每条都能查到原话，修改后保留旧版；需配置对话模型 API 密钥
+
+#### junejuneli - [Github](https://github.com/junejuneli)
+* :white_check_mark: [NewRouters](https://newrouters.com/zh)：面向开发者的图片、视频生成与 Gemini 协议语言模型 API，图片和视频通过 POST /v1/tasks 异步提交再按任务 ID 查询结果，免登录可查实时模型目录 /v1/models 与公开价目 /v1/public-model-pricing，按量计费 - [接入文档](https://newrouters.com/zh/docs)
+
 ### 2026 年 12 月 28 号添加
 
 #### zichen0116 - [Github](https://github.com/zichen0116)
@@ -169,7 +180,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### stillcuriouscat - [GitHub](https://github.com/stillcuriouscat), [博客](https://stillcuriouscat.com)
 * :white_check_mark: [orchplay](https://github.com/stillcuriouscat/orchplay)：编程 agent 的总管，让一个 Claude Code 替你管其他 Claude Code、Codex 和 omp，派活、收结果，要你决定的事在 Slack 上用编号问你，手机上一行字就能回；开源免费，需要 Linux 和 Herdr TUI - [更多介绍](https://stillcuriouscat.com/orchplay/)
-* :white_check_mark: [VoType](https://github.com/stillcuriouscat/votype)：Linux 离线语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，中英文可以混着说；开源免费，用命令行安装，支持 Ubuntu 22.04/24.04 的 Xorg 登录（不支持 Wayland）
+* :white_check_mark: [VoType](https://github.com/stillcuriouscat/votype)：Ubuntu 上的语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，一句话里能夹着说两种语言（比如西班牙语夹英语）；在自己电脑上识别、不需要显卡，开源免费，用一条命令安装，支持 Ubuntu 24.04/26.04 - [更多介绍](https://stillcuriouscat.com/votype/)
 
 #### Fruit(长沙) - [Github](https://github.com/cscxigua)
 * :white_check_mark: [水果 AI 中转站](https://www.cscxigua.com/pricing.html)：大模型 API 中转站，OpenAI 兼容，一个 Key 调 Claude、GPT、Gemini、DeepSeek；预付按量计费、余额不过期，充值 ¥6.8 / ¥34 / ¥68 / ¥136 / ¥340 五档（¥6.8 = $1），新注册不赠送额度
