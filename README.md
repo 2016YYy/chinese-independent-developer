@@ -30,6 +30,57 @@
 
 ## 项目列表
 
+### 2026 年 12 月 30 号添加
+
+#### WebCasa - [Github](https://github.com/web-casa)
+* :white_check_mark: [OpenPCManager（开放电脑管家）](https://openpcmanager.com)：开源、默认离线的 Windows 10/11 电脑管家，内置 102 条公开清理规则、只读空间地图、Defender 安全中心、统一恢复中心与 16 个只读本地 MCP 工具，免费无广告且不装第三方内核驱动 - [更多介绍](https://github.com/web-casa/openPCManager)
+
+#### w6393496-spec
+* :white_check_mark: [Nuance Labs AI](https://nuancelabs.video/)：浏览器在线 AI 短视频与图像工作室，可从文字和照片生成产品镜头、动画肖像或社交媒体开场，支持 Veo、Kling、Seedance 等视频模型与 Nano Banana 图像生成编辑，保留每次生成的原始提示词，便于修改细节和比较不同版本
+
+#### 小简的软件铺 - [Github](https://github.com/ScalarCore), [软件工具墙](https://nerionx.com/#products)
+* :white_check_mark: [轻框截图](https://github.com/ScalarCore/QingKuang)：免费开源的 Windows 截图工具，框选报错按 T 贴到编辑器上，按 O 本地识字或按 V 只录这块区域，Rust 编写，便携包不到 650 KB - [更多介绍](https://qingkuang.nerionx.com/)
+* :white_check_mark: [轻传舟](https://qingchuanzhou.nerionx.com/)：Windows 局域网传输工具，两台电脑核对设备码后直接发文件或文件夹，接收方逐批确认（免费）
+* :white_check_mark: [轻屏护眼](https://qingping.nerionx.com/)：按日出日落调屏幕色温和亮度，能给修图程序设例外，在前台打开时暂停调色
+* :white_check_mark: [轻启键](https://qingqijian.nerionx.com/)：按 Alt + Q 搜索程序和文件，记不清全名时可以输拼音首字母，搜索范围自己选
+* :white_check_mark: [轻写笺](https://qingxiejian.nerionx.com/)：Markdown 编辑器，左边改原文右边看排版，草稿单独暂存，专业版可导出 Word 和 PDF
+* :white_check_mark: [轻卸](https://qingxie.nerionx.com/)：批量卸载时依次调用软件原厂向导，核对残留缓存后可先隔离，在恢复区查看
+* :white_check_mark: [纸简 PDF](https://zhijian.nerionx.com/)：Windows 本地 PDF 编辑器，合并、压缩等共 38 个工具，有免费基础版，专业版可试用 7 天
+* :white_check_mark: [轻始开始菜单](https://qingshi.nerionx.com/)：Windows 开始菜单替换工具，三种免费布局，按 Win 再输 kzmb 就能找控制面板，支持恢复系统菜单
+
+#### Nuff5a1d - [GitHub](https://github.com/Nuff5a1d)
+* :clock8: [小满档期](https://kamisama.si/#projects)：给模特、主播和自由接单者做的排期对账微信小程序，用月历排档期、记工时，月底逐单核对约定报酬和待结尾款，目前可预约上线通知
+
+#### zollero - [Github](https://github.com/zollero)
+* :white_check_mark: [TabPico](https://tabpico.pages.dev/zh/)：免费 Chrome 标签页管理扩展，可按访问顺序切回刚看的标签，从桌面聊天或邮件打开的链接能先在小窗预览，再移回主窗口 - [更多介绍](https://tabpico.pages.dev/zh/how-to/switch-to-last-tab)
+
+#### 单单有据
+* :white_check_mark: [单单有据 · 快递账单差额核对工具](https://dandan-trial.timelybracelet64.chatgpt.site/offline)：按目的省份和固定首续重协议价，逐票复算国内仓的国内快递费，网页可免费试算三票，一票偏高 1.50 元，另一票偏低 0.50 元，合计只差 1 元，却有两票要复查，电脑离线版支持导入账单并导出 Excel，首发价 ¥1.99
+
+#### YikeToB(江门)
+* :white_check_mark: [ImgWell](https://imgwell.cn/)：免费图片与 PDF 批量工具站，支持压缩、加水印、改尺寸、PDF 转图片、PDF 去水印和九宫格切图，纯浏览器本地运行不上传，免注册无水印
+
+#### lyknjharod-oss - [Github](https://github.com/lyknjharod-oss)
+* :white_check_mark: [ForgeGFX](https://forgegfx.org/)：面向 Roblox 游戏创作者的 AI 缩略图与游戏图标生成工具，输入游戏链接、截图或文字描述即可生成 1920×1080 缩略图与 512×512 图标，标题图层可独立编辑并带底部玩家数安全区检查，免注册可免费试做 1 张，另提供免费尺寸裁切与 1000 万+ Roblox Image ID 搜索工具
+
+#### kithub - [Github](https://github.com/richardor)
+* :white_check_mark: [FreeKitHub](https://freekithub.com/zh/)：浏览器本地文件工具，支持把图片压到目标 KB 以内、无损或按目标大小压缩/合并/拆分 PDF、HEIC 转 JPG，免费无需注册，文件不上传服务器
+
+#### chenchiwei - [Github](https://github.com/chenchiwei)
+* :white_check_mark: [Transpilot](https://transpilot.io/zh-cn)：会议双向语音翻译软件，你听到对方说你的语言，对方听到你说他的语言，只需你一方安装，不用机器人入会，适用 Zoom、Teams、腾讯会议、飞书等，支持 Mac 和 Windows，可免费试用，付费版按月订阅
+
+#### kiya0908 - [Github](https://github.com/kiya0908)
+* :white_check_mark: [Seatingchartly](https://seatingchartly.com)：免费在线座位表工具，粘贴名单后可排婚礼桌位或教室座位，支持自动排座和分开坐、坐一起规则，可导出无水印 PNG、PDF 或 CSV
+
+#### 陈陈
+* :white_check_mark: [送货单工作台](https://chenchen-tools.cuddlydecor1025.chatgpt.site/)：把 Excel 或 CSV 商品明细按单号分成可编辑的 Word 送货单，免登录，一次可免费打包导出最多 100 份，另可选订单对账脚本定制（¥299/项目）
+
+#### HangMine - [Github](https://github.com/HangMine)
+* :white_check_mark: [LayerLab 洞洞板生成器](https://layerlab.ki-ki.app/zh-cn/edit/)：3D 打印洞洞板时，输入宽高就能重新排孔，缩窄板子也能保留 40 mm 同排孔距，免费、免登录，直接在浏览器导出 STL
+
+#### zeykmz
+* :white_check_mark: [发前查](https://faqiancha.acutecargo256.chatgpt.site/)：发方案前，可按免费清单逐项排查 Word 页眉、Excel 隐藏工作表和 PPT 演讲者备注里的旧客户名，付费离线版支持批量检查自己的文件
+
 ### 2026 年 12 月 29 号添加
 
 #### Alysia311
@@ -609,7 +660,7 @@
 * :white_check_mark: [Tingo 听过](https://tancheng33.github.io/tingo/)：AI 会议纪要桌面应用，纪要里的时间戳点一下就能回听原话；录音和转写都在本机完成，不上传录音，支持 Windows x64 和 Apple 芯片 Mac，免费开源 - [GitHub 源码](https://github.com/tancheng33/tingo)
 
 #### qiaoke203 - [GitHub](https://github.com/qiaoke203)
-* :white_check_mark: [搜盘岛考勤表](https://soupandao.top/r/attendance-2027)：选好月份就能免费打印 15 人考勤空表，上午和下午分开记，无需登录。2027 年全年 Excel 通过夸克网盘领取，可能需要登录，站方可能获得推广收益
+* :white_check_mark: [搜盘岛考勤表](https://soupandao.top/r/attendance-2027)：搜盘岛考勤表提供 2027 年全年 Excel 模板，按月打印、上下午分开记录。文件从夸克网盘免费领取，保存可能需登录，分享者可能获得推广收益
 
 #### zdfgu113 - [GitHub](https://github.com/zdfgu113)
 * :white_check_mark: [Keelquota 账单核对试用](https://keelquota-pilot.thanhthiet51.chatgpt.site/?lang=zh)：免费对账练习，用两轮各 12 笔模拟账单对比手动核对和工具提示下的用时、漏查与误报，无需登录或上传公司资料
