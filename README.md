@@ -32,7 +32,24 @@
 
 ### 2026 年 12 月 30 号添加
 
-#### Zhou - [Github](https://github.com/dandelion-promise520)
+#### h975434105-design - [Github](https://github.com/h975434105-design)
+* :white_check_mark: [BranchPaper](https://branchpaper.com/)：把课程笔记、读书摘录和本地配图整理成带目录书签的 PDF，下载前可逐页预览 A4 或 Letter，单份免费、无需注册 - [更多介绍](https://github.com/h975434105-design/markdown-pdf-templates/tree/main/tile-cache)
+
+#### APEXER 团队(杭州) - [Github](https://github.com/ApexerAI)
+* :white_check_mark: [APEXER 免费电商图视本地预检工具箱](https://apexerai.com/free-tools)：电商商品图与短视频上架前质检工具箱，内置白底 RGB 255 占比检查、7 平台安全裁切预览、1–10 图批量纯白补边 ZIP、超长详情图避字切图、透明 PNG 黑白底查毛边、XMP/ICC/EXIF 只读诊断与 9:16 短视频安全区预览等 7 款功能，纯浏览器本地运行零上传免登录 - [更多介绍](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist)
+
+#### MyThebs
+* :white_check_mark: [采购比价试算台](https://caigou-bijia.sunxiaochuan777.chatgpt.site/)：填两份报价看拆单运费上限，按出餐份数比较两家整箱到货总价，或调运费看三家供货的 7 种组合。网页免费免登录，报价在本地计算，另有 19.90 元 Excel 表和 29.90 元餐饮离线版可选
+
+#### zyonlab - [GitHub](https://github.com/zyonlab)
+* :white_check_mark: [Appidge](https://appidge.com/zh/)：Mac 分应用代理工具，让单个应用走你自己的代理、直连或禁止联网，看得到每条连接是哪个程序发起的，不是 VPN，不含节点，需 macOS 26 和 Apple 芯片，免费试用 7 天，之后 9.99 美元买断 - [更多介绍](https://github.com/zyonlab/appidge)
+
+#### 表格打样间
+* :white_check_mark: [图货报价单](https://tuhuo-quote.triplebead16.chatgpt.site/)：带图报价单工具，按货号批量配图，缺哪张就补哪张，可导出带图 Excel 或打印成 PDF。网页免登录试用 5 款商品，电脑离线版每批最多 300 行，当前版本 39 元买断
+
+#### Liu - [Github](https://github.com/dandelion-promise520)
+* :white_check_mark: [证件防盗水印与身份证A4合成](https://dandelion-promise520.github.io/local-id-watermark/)：纯本地离线隐私工具，支持证件平铺防盗水印、身份证正反面 1:1 自动排版 A4 复印件 + 黑白复印滤镜、交互式马赛克涂抹打码与一键打印 PDF，可断网运行零上传免费开源 - [更多介绍](https://github.com/dandelion-promise520/local-id-watermark)
+* :white_check_mark: [2027 新年头像挂件与祝福贺卡](https://dandelion-promise520.github.io/2027-avatar-frame/)：跨年头像与拜年工具，内置 6 款矢量 2027 头像挂件（自定义印章）与 8 类对象 32 条高情商跨年祝福及宣纸贺卡 PNG 生成，照片本地处理零上传免费开源 - [更多介绍](https://github.com/dandelion-promise520/2027-avatar-frame)
 * :white_check_mark: [2027 跨年专属名字烟花](https://dandelion-promise520.github.io/2027-new-year-fireworks/)：跨年烟花与互动情书生成器，输入对方名字在夜空粒子绽放，自带 2027 倒计时、Web Audio 合成音效、逃跑表白按钮与 1080×1440 纪念海报 PNG 导出，单文件纯前端免费开源无需注册 - [更多介绍](https://github.com/dandelion-promise520/2027-new-year-fireworks)
 * :white_check_mark: [2026 年度关键词海报生成器](https://dandelion-promise520.github.io/2026-annual-wrap-card/)：岁末年度总结海报工具，内置报纸头版号外、35mm 电影胶片、朱红日历撕页、2027 登机牌 4 套 Canvas 模板，支持本地传图与 3:4 / 9:16 高清 PNG 导出，照片零上传免费开源 - [更多介绍](https://github.com/dandelion-promise520/2026-annual-wrap-card)
 * :white_check_mark: [2027 年会抽奖大屏网页版](https://dandelion-promise520.github.io/2027-annual-lottery-web/)：免安装离线大屏抽奖工具，支持 Excel/WPS 名单粘贴自动去重、加密随机公示、现场弃奖补抽、3 套舞台主题与一键导出含公司 Logo 和名单的定制离线单文件 HTML，免费开源无广告 - [更多介绍](https://github.com/dandelion-promise520/2027-annual-lottery-web)
@@ -48,6 +65,8 @@
 * :white_check_mark: [ReaderMarkdown](https://readermarkdown.pages.dev/)：Chrome Markdown 阅读与编辑工具，支持将文档、图片、Mermaid 图表和公式导出成单个离线 HTML 文件，也可导出 PDF，收件人无需安装插件即可阅读 HTML - [更多介绍](https://readermarkdown.pages.dev/guide/export)
 
 #### 数码工具使用资料店
+* :white_check_mark: [双联送货单试印](https://excel-serial-rows.lihaopeng94.chatgpt.site/#slips)：双联送货单免费下固定3页A4试印PDF，0008至0010，顾客和店家各手写同号1联，离线版改店名和首号2.90元，未上架仅询价
+* :white_check_mark: [年会双联券试抽](https://excel-serial-rows.lihaopeng94.chatgpt.site/#tickets)：年会抽奖网页可免费试抽8个示例号，不重复，可看同号双联签到券，完整离线版支持1至500人，报价12元，未上架仅询价
 * :white_check_mark: [数字标签连续编号](https://excel-serial-rows.lihaopeng94.chatgpt.site/)：数字标签排号网页，从 0099 自动排到 0100 时保留开头的 0，免费排两批，每批最多 20 个号码，可免费下载 A4 标签 PDF
 
 #### Weenas - [Github](https://github.com/weenas)
@@ -480,6 +499,7 @@
 * :white_check_mark: [图序 · 图纸交付核对台](https://cosmic-memoir-zh65.here.now/?via=indie)：发图前从 Excel 粘贴清单，按文件名核对漏图、重号和修订版次，导出改名副本 ZIP 与交付清册，免登录，图纸留在本机，每批 10 份免费
 
 #### Shengteng Hou - [GitHub](https://github.com/shengtenghou4-star)
+* :white_check_mark: [天气预报复盘 Forecast Check](https://shengtenghou4-star.github.io/forecast-check/)：导入气温预报和实测记录，按城市和提前天数比较误差，看预报通常偏热还是偏冷 - [开源说明](https://github.com/shengtenghou4-star/forecast-check)
 * :white_check_mark: [千城路线实验室](https://shengtenghou4-star.github.io/tour-1000/)：浏览器里的旅行商问题实验台，画出 1,000 个城市的闭环，逐步换边缩短路线，导入自己排的顺序检查有没有漏点 - [开源说明](https://github.com/shengtenghou4-star/tour-1000)
 * :white_check_mark: [复核排班台 PaymentIntegrity](https://shengtenghou4-star.github.io/payment-integrity/)：给定工时和复核名额，对比按风险排序与按预估净值选单的两份清单，可用内置合成样例或导入 ClaimForge 评分表，在浏览器本地计算并导出 CSV - [更多介绍](https://github.com/shengtenghou4-star/payment-integrity/blob/main/CLAIMFORGE.md)
 
