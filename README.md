@@ -32,6 +32,16 @@
 
 ### 2027 年 1 月 1 号添加
 
+#### XiaoLr - [褪白之庭](https://xiaolr.work/)
+* :white_check_mark: [角色卡生成器](https://xiaolr.work/tools/character-card-generator/)：写小说时从 11 栏里选出需要的人物设定，导出 Word 或人物卡 PNG。模板免费，按关键词用 AI 生成每次消耗 1 积分
+* :white_check_mark: [小说人物提取](https://xiaolr.work/tools/novel-character-extractor/)：在浏览器本地读入 TXT 或 Markdown，按章节核对人名、别名和原句，挑选摘录整理成人物册或酒馆 V2 角色卡
+
+#### Gregory Shek - [GitHub](https://github.com/searan9999-star)
+* :white_check_mark: [WhatsApp 外贸翻译助手](https://translate.maxentro.cloud)：外贸跟单时，在电脑 Chrome 或 Edge 的 WhatsApp 网页版看询盘中文对照、转写翻译客户语音，中文拟好回复后预览外语再发送（经第三方翻译，文字免注册试用 10 次，支付宝月付 20 元）
+
+#### poopsterbate（杭州） - [GitHub](https://github.com/poopsterbate)
+* :white_check_mark: [Rustype](https://github.com/poopsterbate/Rustype/releases/latest)：开源离线拼音输入法，支持简繁切换、中英混输和拼写纠错，打字时能直接查看声调和词义，适用于 Windows、macOS 和 Linux - [使用示例和源码](https://github.com/poopsterbate/Rustype)
+
 #### Tw93 - [Github](https://github.com/tw93), [Twitter](https://x.com/HiTw93), [博客](https://tw93.fun)
 * :white_check_mark: [Yado](https://yado.house/zh/)：在 Mac 上管理 iPhone 和 iPad 的原生工具，清理重复照片、大视频、旧截图和应用缓存，按月增量归档照片到 Mac 或移动硬盘，本地加密备份并可搜索导出聊天记录与备忘录；搭配国区 App Store 免费的 [iPhone 搭档](https://apps.apple.com/app/id6835864021) 支持离开自动锁屏、靠近解锁、蓝牙翻页笔和局域网加密传文件，免费试用后一次买断
 
@@ -119,6 +129,8 @@
 #### ET Orchard Tools
 * :white_check_mark: [Stream Week Atlas 直播周表](https://etorchard-csv.activecherry16.chatgpt.site/stream-week/?lang=zh-Hant)：主播按自己的时区填一周最多 14 场直播，按观众所在城市换算日期和时间，免费逐城导出无水印 PNG、复制 Discord 时间戳，批量出图另购（繁中及英文界面）
 * :white_check_mark: [Stocktake Review 盘点核对](https://etorchard-csv.activecherry16.chatgpt.site/stocktake/?lang=zh-Hans&example=yes)：比对盘点前后的两份 Shopify 库存 CSV 和实盘表，分开列出期间有变动的商品和数量差异，不回写库存，每表 1 万行及 10 MiB 内可免费核对，英文离线版另购
+* :white_check_mark: [CSV Merge & Review 订单比对](https://etorchard-csv.activecherry16.chatgpt.site/?example=yes&lang=zh-Hant)：合并多份 CSV 时按订单号找出改过数量或状态的记录，保留两版供核对，完全重复的行另列，可导出 Excel。繁中示例可直接试，每批 100 行内免费
+* :white_check_mark: [Barcode Tally 条码盘点表](https://etorchard-csv.activecherry16.chatgpt.site/barcode-count/tw/)：用 Shopify 商品 CSV 对照门店扫码记录，同一 SKU 的新旧条码合并计数，一码对应多款商品时先暂停导出。繁中版免费，按单店导出实盘表，不改店内库存
 
 #### 守真（山东潍坊安丘） - [Github](https://github.com/verdade-notes)
 * :white_check_mark: [VerdadeGuard](https://github.com/verdade-notes/VerdadeGuard)：单个 exe、1281 个功能的免安装开源 Windows 电脑管家（Go 编写，零依赖）
@@ -314,6 +326,10 @@
 * :white_check_mark: [六列变分组柱图](https://excel-serial-rows.lihaopeng94.chatgpt.site/#bars)：离线制图工具，粘贴从Excel或WPS复制的六列数据，最多12行，生成三排柱状图，可免费导出PNG。改列序和配色19.90元，未上架仅询价
 * :white_check_mark: [两级评审跟踪表](https://excel-serial-rows.lihaopeng94.chatgpt.site/#review)：Excel评审跟踪表，改到V3却只复核了V2，总表会提醒重看新版，互审和终审各可填12条，免费下载。改表头加逾期标记9.90元，未上架仅询价
 * :white_check_mark: [凭证差额速查](https://excel-serial-rows.lihaopeng94.chatgpt.site/#voucher)：Excel凭证差额表，借贷总额相同，也能按凭证号找出哪张借方多了200元，免费版30行。按列序定做最多300行9.90元，未上架仅询价
+* :white_check_mark: [照片按文件名排进 Word](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=captions)：把照片排进 Word，电脑 Chrome 离线免费，最多30张JPG或PNG，按文件名自动配题注，每页1张或2张，加项目名和日期9.90元仅询价
+* :white_check_mark: [一份出货数生成两份周报](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=week)：出货周报工具，填一次两周件数就能导出 Excel 和一页 PPT，3组用电脑 Chrome 离线免费，4或5组代做两份文件19.90元仅询价
+* :white_check_mark: [排班表转日历](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=roster)：把已排好的早晚夜休转成日历文件，跨午夜也能用，最多31天用电脑 Chrome 离线免费，改班名和时段9.90元仅询价
+* :white_check_mark: [一笔回款抵了哪几单](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=oldest)：约好先还旧单时，算每单还欠多少，不自动入账，单客户30单30笔回款用电脑 Chrome 离线免费，调表头顺序19.90元仅询价
 
 #### Weenas - [Github](https://github.com/weenas)
 * :white_check_mark: [映湾投屏 CastBay](https://castbay.app)：免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏
@@ -924,7 +940,7 @@
 * :white_check_mark: [瞎搜](https://xiasousou.pages.dev/)：免费中文 Telegram 搜索机器人，搜公开群组、频道、视频、音乐、新闻，支持内联搜索 @xiasousouBot
 
 #### dingzhengyuan5-design - [GitHub](https://github.com/dingzhengyuan5-design)
-* :white_check_mark: [改片对照](https://zhuankuai.com/o/bread/uz3GlRglg)：做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）
+* :white_check_mark: [改片对照](https://zhuankuai.com/o/bread/uz3GlRglg)：做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）；现在可以直接在浏览器里用内置样片试，看看修改前后不同时间点的对应截图和图文回执，不用下载或注册 - [免费体验新版](https://reviewpair-try.dingzhengyuan5.chatgpt.site)
 
 #### RogueAI2077 - [GitHub](https://github.com/RogueAI2077)
 * :white_check_mark: [IsIPOK](https://isipok.com)：多源交叉排查真假住宅 IP 与服务器信誉的在线工具，把多家 IP 归属库、BGP 上游机房占比、跨区广播声明、PTR 反向解析与 15 源公开黑名单摊在一页，支持一次对比 20 个 IP、全球测速与截图前一键隐藏 IP，不保存查询记录；零依赖 Node.js 命令行版已开源 - [开源 CLI](https://github.com/RogueAI2077/isipok)
@@ -1149,6 +1165,7 @@
 * :white_check_mark: [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh)：Google 相册搬家检查工具，在浏览器本地配对照片与 JSON，标出同名冲突，对照 19 个城市的日期变化
 * :white_check_mark: [美国礼卡折扣计算器](https://bonus-card-calendar.reassuringpineapple64.chatgpt.site/gift-card-discount-zh)：买礼卡前算算实际几折，把没用完的余额、手续费和过期赠额算进去，还能看信用卡返现没到账时要多付多少
 * :white_check_mark: [供应商交期确认](https://invoice-row-check.reassuringpineapple64.chatgpt.site/)：外贸跟单工具，填两次回复的日期和含义，都是发货日或都是到货日时计算提前或推迟几天，一次说发货、一次说到货时生成中英文邮件让你问清楚，免费免注册 - [工具直达](https://invoice-row-check.reassuringpineapple64.chatgpt.site/po-date-check-zh)
+* :white_check_mark: [Last Bonus Day 赠券排期](https://efancyllc.github.io/last-bonus-day/)：赠券到期日历，勾选每周能去的日子，排除没空的日期，按剩余次数和最短间隔倒推最晚哪天要去第一次。中英双语，可导出日历文件 - [更多介绍](https://github.com/efancyllc/last-bonus-day)
 
 #### Morrowind-Free - [GitHub](https://github.com/Morrowind-Free)
 * :white_check_mark: [肺境 PulmoStudio](https://morrowind-free.github.io/PulmoStudio/)：Windows 肺部 CT 三维可视化工具，点选肺段候选区即可同步查看三个方向的 CT 切片，内置公开示例可免费体验，导入自备 DICOM 需付费授权，仅供个人研究，不用于诊断或手术规划 - [图解教程](https://github.com/Morrowind-Free/PulmoStudio/blob/main/lung-ct-guide.md)
@@ -3559,64 +3576,6 @@
 
 #### rudy2steiner - [Github](https://github.com/rudy2steiner)
 * :white_check_mark: [ReclipMuse](https://www.reclipmuse.com)：上传 1–3 张照片，选择 Hotel Lobby、Burning Bridges、Fireline 等效果，生成 5–30 秒 AI 说唱短视频（独立工具，非官方）；一次性积分包 $4.90 起
-
-### 2026 年 10 月 27 号添加
-
-#### xianyu110 - [Github](https://github.com/xianyu110)
-* :white_check_mark: [airapvideo](https://ai-rap-video.asia)：人声 + 照片生成 9:16 对口型说唱短视频（独立工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Alors on Danse AI](https://tryalorsondanse.video)：两张照片生成约 15 秒白棚双人舞短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Bad Times AI](https://badtimesai.cc)：一张照片生成约 15 秒 9:16 争吵/对口型舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [bbywowguy AI](https://bbywowguyai.cc)：一张照片生成约 10 秒 9:16 quince/concha 梗短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Burning Bridges AI](https://burningbridgesvideoai.com)：1–2 张照片生成派对模板短视频，银杯与 Where she at 两套素材（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Cat in the Hat AI](https://catinthehat.cc)：一张照片生成约 10 秒 9:16 门铃万圣节恶搞短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :x: [ChatGPT Millionaire AI](https://chatgptmillionaire.cc)：一张自拍生成约 10–13 秒「Get a job.」梗短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [ChatGTT](https://chatgtt.cc)：一张照片生成约 10–13 秒 9:16 信用卡拒付梗短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Cheba Man AI](https://chebamanai.cc)：一张全身照生成约 15–17 秒红色舞台 Tecktonik 短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Choosin Texas AI](https://choosintexas.run)：一张照片生成约 15 秒 9:16 emo 屋顶翻唱短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Chuttamalle Dance AI](https://trychuttamalle.app)：授权人像生成约 15 秒 9:16 生成式舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [coralineai](https://coralineai.run)：一张自拍生成约 10 秒 9:16 纽扣眼人偶变身短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Corpse Bride AI](https://corpsebride.cc)：一张照片生成约 10 秒 9:16 鬼新娘/新郎墓园共舞短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Devil Wears Prada AI](https://pradaai.cc)：一张照片生成约 15 秒 9:16 街头造型焕新短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Flying Roadster AI](https://flyingcarai.cc)：一张自拍生成约 10–12 秒夜坡垂直喷气翻转短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Hotel Lobby AI](https://tryhotellobby.app)：两张照片生成约 15 秒酒店大堂双人短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Hug In Heaven AI](https://huginheaven.cc)：两张照片生成约 12–15 秒天堂楼梯重逢纪念短片，18+（独立纪念工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [JeanPhilAI](https://jeanphilai.cc)：一张照片生成约 12–15 秒金发波波头加小胡子短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Kiss Cam AI](https://coldplayaffairai.cc)：1–2 张照片生成约 10 秒体育场 kiss-cam 短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Raindance AI](https://raindanceai.click)：两张照片生成约 15 秒码头多镜头短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [RemixMeme](https://remixmeme.com)：用照片生成舞蹈、宠物和搞笑梗短视频，内置模板直接用（独立工具，非官方）
-* :white_check_mark: [Rumpelstiltskin Dance AI](https://rumpelstiltskindance.video)：1–2 张照片生成谷仓踮脚舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [ShanShenBu AI](https://shanshenbuai.cc)：一张照片生成约 13–15 秒 9:16 闪身步舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Unforgettable Car AI](https://unforgettablecarai.cc)：一张自拍生成约 10 秒 9:16 纸牌揭车短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Venom Car AI](https://venomcarai.cc)：一张车照片生成约 15 秒黑液车库组装短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [venommakeup AI](https://venommakeup.cc)：一张照片生成约 10 秒 9:16 万圣节半脸黑液短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [Victoria Secret AI](https://victoriasecretai.cc)：一张照片生成约 10 秒 9:16 天使翅膀走秀短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [White Chicks AI](https://whitechicks.cc)：1–2 张照片生成约 10–12 秒 9:16 夜景敞篷车对唱短视频，支持双人或宠物（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [wywmysweetie AI](https://wywmysweetie.run)：一张照片生成约 13 秒 9:16 jersey-club 舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起
-* :white_check_mark: [ZombieHug](https://aizombie.app)：两张照片生成竖屏僵尸爱情故事短视频，多镜头带音效（独立粉丝工具，非官方）；按条付费 $6.99 起
-
-#### 影下独作 IndieShade - [Github](https://github.com/indieshade)
-* :white_check_mark: [回想册 Idea Rewind](https://indieshade.com/products/recollect/)：碎片笔记 App，随手记录文字、照片、录音和视频，用多个收纳箱交叉归类，再以卡片回顾、继续写旧想法；本地记录无需注册，基础功能免费、可选 Pro。iOS 已上线，Android 正在 Google Play 封测 - [App Store](https://apps.apple.com/cn/app/id6806823786)
-
-#### fengyandefeng(佛山) - [Github](https://github.com/fengyandefeng)
-* :white_check_mark: [风言写作](https://www.linkwrite.cn)：面向长篇小说与网文连载的本地写作软件，随正文呈现相关人物与世界观设定，支持设定属性追踪、卷章管理和同一局域网手机续写；书稿保存在自己的电脑，基础创作免费、无需注册
-
-#### Zin - [Github](https://github.com/zina26)
-* :white_check_mark: [Spaceora](https://spaceora.app/)：AI 家居与花园设计工具，上传一张房间或庭院照片即可生成室内改造、虚拟布置、景观和后院设计效果，并可根据 USDA 种植区推荐植物；提供免费使用次数，生成结果用于设计构思而非精确施工图
-
-#### Charlie W - [Github](https://github.com/charliewwdev)
-* :white_check_mark: [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage)：可自己部署的 AI 短剧工作台，剧本→角色→场景→道具→分镜→配音→剪辑一条线走完，角色和场景参考图跨镜头复用保持人物一致；Docker Compose 部署，接任意 OpenAI 兼容大模型，图像视频走 Seedream/Seedance（付费 API）或自己的 ComfyUI，AGPL-3.0 开源 - [在线体验](https://openmontage.dtok.io)
-
-#### Jazmín - [Github](https://github.com/ljmng7)
-* :white_check_mark: [MacMix](https://macmix.jazminli.com)：Mac 菜单栏音量混音器，支持按应用独立调节音量、自定义 EQ 和多设备输出；基础功能免费，高级功能 ¥29.99 一次性买断，代码全部开源（GPL-3.0） - [GitHub](https://github.com/ljmng7/MacMix)
-
-#### 枯白啃设计 - [Github](https://github.com/kubai087)
-* :white_check_mark: [Lumno](https://lumno.kubai.design/)：浏览器命令栏与新标签页扩展，任意网页一个快捷键同时搜索标签页、书签和历史记录，支持拼音搜中文、40+ 网站站内搜索和直接问 ChatGPT/DeepSeek 等 AI；免费开源（GPL-3.0），本地处理无需注册，支持 Chrome / Edge / Firefox - [GitHub](https://github.com/kubai087/lumno-extension)
-
-#### tumingke0 - [Github](https://github.com/tumingke0)
-* :white_check_mark: [涟漪](https://ripplefocus.github.io/)：安卓上的戒短视频与防沉迷小工具（自己管手或家长管孩子看手机都能用）。自带晚间专注时段与短视频每日时长上限；收紧规则立刻生效，放松规则或卸载得先等 15 分钟～2 小时冷静期或由家长/亲友输入解锁码（支持防卸载、防改系统时间，以及可选的本机无线调试高级保护，杀后台或重启手机都能自己恢复，不影响电话和闹钟）。免费无广告，数据纯本地 - [安装包下载](https://github.com/ripplefocus/ripplefocus.github.io/releases/latest)
-
-#### DreamOfXM - [Github](https://github.com/DreamOfXM)
-* :white_check_mark: [DiskWise](https://github.com/DreamOfXM/diskwise)：Mac 磁盘清理工具，把整块盘画成一个环，每一段写明是什么、删了会怎样；node_modules、Xcode、Docker 和 AI 工具缓存能按项目列出来，删除只进废纸篓、随时可撤销；免费开源、无订阅、不联网 - [App Store](https://apps.apple.com/cn/app/id6813265402)
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
