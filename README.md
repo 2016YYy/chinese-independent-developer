@@ -30,7 +30,53 @@
 
 ## 项目列表
 
+### 2027 年 1 月 2 号添加
+
+#### Smallbatch Desk
+* :white_check_mark: [Folio 婚宴席卡排版工具](https://smallbatch-desk.netlify.app/place-cards/)：从表格粘贴姓名和桌号，免费生成对折席卡。每张 A4 纸排四席，单面打印、对折后两侧都能看到姓名。英文界面，免注册，另售 7 美元活动套装
+
+#### aurthur - [GitHub](https://github.com/aurthur)
+* :white_check_mark: [PhotoMemorial AI](https://photomemorial.ai/)：两年前在国内给墓园做过一个纪念逝者的产品，后来因为政策原因没做下去。最近发现海外也有不少类似的需求，就又把这个项目捡了起来。最开始只是想帮人补一张没来得及拍的合影，比如女儿结婚时，爸爸已经不在了。后来陆陆续续做了[老照片修复](https://photomemorial.ai/zh/restore-old-photos)、[AI 拥抱视频](https://photomemorial.ai/zh/ai-hug-video)、[声音克隆](https://photomemorial.ai/zh/memorial-voice-cloning)、[让照片说话](https://photomemorial.ai/zh/talking-photo)，最近还做了一个免费的 [3D 在线纪念花园](https://photomemorial.ai/zh/online-memorial-website)，方便不在一个城市的家人一起纪念亲人
+
+#### The Extra Move
+* :white_check_mark: [Pair Board 国际象棋双人题卡](https://chess-pair-board.netlify.app/zh/)：免费国际象棋制题工具，粘贴 FEN 或选用示例，一张 A4 纸印出两个视角，剪开后一人想进攻、一人找防守。免注册，局面在浏览器内处理，另售 9 美元中英双语教练包
+
+#### YANW-RGB - [GitHub](https://github.com/YANW-RGB)
+* :white_check_mark: [NuboTrip](https://nubotrip.com/?from=cn-indie-list)：免费免注册、飞行模式离线可用的出境通关与漫游避坑工具，输入护照与目的地一屏生成 11 本护照 × 14 国官方免费入境码、8 种矢量电源插头示意图、国际漫游 vs 本地 5G eSIM 省钱测算、全屏双语打车/忌口卡，以及欧盟 EU261（€250–€600）与美航 DOT 航班延误赔付核对 - [独立手机版](https://nubotrip.com/app-preview/app/)
+
+#### 半格工房
+* :white_check_mark: [上上上签](https://halfgrid.cc/year/)：新年祝福图生成器，选个心愿就能为朋友点亮花灯，保存或转发签图。生日可以留空，填了也只在本机换算生肖，不会印在图上
+* :white_check_mark: [爆款雷达](https://halfgrid.cc/radar/)：Temu 销量追踪工具，在 Chrome 侧栏按商品 ID 记录每天的销量，对比当天与此前六天的日均销量，挑出明天值得复查的商品。网页版支持手动录入和批量导入
+
 ### 2027 年 1 月 1 号添加
+
+#### Ava Ward
+* :white_check_mark: [AI Skydive](https://aiskydive.org/)：AI 视频与图片生成器，支持从文字或照片生成短视频、编辑图片，并为社交内容选择模型、时长、分辨率和画幅
+
+#### 小满 - [GitHub](https://github.com/linggen)
+* :white_check_mark: [灵根 Linggen](https://linggen.dev/zh?from=cn-indie-list)：iPhone 和 Mac 上的 AI 私人助理，说过的事她记得，记忆存在你自己的设备上；能看账单、放你自己的音乐、陪你玩一个修仙故事，用自己的模型免费（iPhone 版仅中国大陆以外的 App Store 上架）
+
+#### AI星码 - [Github](https://github.com/qq8099), [博客](https://aixmb.com)
+* :white_check_mark: [KixTest](https://kixtest.com)：免费在线设备测试，22 个工具在浏览器本地运行不上传、免注册，含麦克风测试、摄像头测试、会议一键检查、扬声器左右声道、键盘、鼠标双击、屏幕坏点、刷新率、手柄漂移、触摸屏等，测出问题有分步骤排障，支持 5 种语言
+
+#### Wopally - [GitHub](https://github.com/00-ld)
+* :white_check_mark: [Wopally Studio](https://wopally.cn/)：在线生图与改图工具，点开样图就能查看完整提示词，可上传最多 7 张参考图来调整主体、构图和光线 - [查看样图和参数](https://wopally.cn/explore)
+
+#### NolanLai - [GitHub](https://github.com/nolangz)
+* :white_check_mark: [Separatit](https://openstring.fyi/zh/)：免费开源的乐器跟练工具，在本机把电脑正在播放的声音分为人声、贝斯、鼓和其他乐器，单听一轨扒谱或静音一轨跟练，支持 Apple 芯片 Mac 和 Windows x64 测试版 - [18 秒分轨试听](https://openstring.fyi/zh/stem-separation-demo)
+
+#### WiseInvest513 - [GitHub](https://github.com/WiseInvest513)
+* :white_check_mark: [Wise Invest](https://www.wise-invest.org/)：中文投资教程与计算工具，用[复利计算器](https://www.wise-invest.org/tools/compound-calculator)逐年看定投本金和收益，用[补仓计算器](https://www.wise-invest.org/tools/average-down)算新均价和回本涨幅，还能对比[同样 100 美元投向六类资产的历史表现](https://www.wise-invest.org/tools/asset-growth)
+* :white_check_mark: [WiseTicks](https://www.wise-etf.com/)：纳指 100 和标普 500 基金对比工具，可查[场外 QDII 代销限额](https://www.wise-etf.com/today/qdii-limits)和数据日期，按[场内 ETF 溢价率](https://www.wise-etf.com/etf?sort=premium&direction=desc)排序，用同一笔预算[试算场内外买入成本](https://www.wise-etf.com/tools/cost)
+
+#### MV Buddy 团队
+* :white_check_mark: [MV Buddy 歌词视频工具](https://mvbuddy.com/zh-CN/)：给自己的 MP3 逐句标记歌词时间，或粘贴 LRC 整体校时，在浏览器本地免费导出 MP4 歌词视频和 SRT 字幕，无需注册（MP3 限 5 分钟、24 MB，另有按积分付费的 AI 创作台）
+
+#### 知否博客团队 - [Github](https://github.com/webjohnjiang), [博客](https://zhifouzhifou.cn/t/zhifou)
+* :white_check_mark: [知否博客](https://zhifouzhifou.cn)：中文长文博客平台，支持 Markdown 写作，文章自动沉淀为个人 AI 知识库并提供带出处问答，支持 MCP 接入、独立域名、一键导出与老博客搬家，原生提供 Sitemap、RSS、/llms.txt 和 JSON-LD - [更多介绍](https://zhifouzhifou.cn/about)
+
+#### 清单工坊
+* :white_check_mark: [复报价清单](https://qingdan-compare.delightfulcacao129.chatgpt.site/)：Excel/WPS 询价单比对工具，按料号找出单位、数量和交期变化，重号另列复核。每表 15 行免费试用，浏览器本地处理
 
 #### XiaoLr - [褪白之庭](https://xiaolr.work/)
 * :white_check_mark: [角色卡生成器](https://xiaolr.work/tools/character-card-generator/)：写小说时从 11 栏里选出需要的人物设定，导出 Word 或人物卡 PNG。模板免费，按关键词用 AI 生成每次消耗 1 积分
@@ -294,6 +340,8 @@
 
 #### 表格打样间
 * :white_check_mark: [图货报价单](https://tuhuo-quote.triplebead16.chatgpt.site/)：带图报价单工具，按货号批量配图，缺哪张就补哪张，可导出带图 Excel 或打印成 PDF。网页可看带水印的报价单效果图，电脑离线版每批最多 300 行，当前版本 39 元买断
+* :white_check_mark: [订单对账助手](https://mbd.pub/o/bread/YZaakplwaw==)：按单号核对订单和收款，查漏单、差额和两张原表的行号。每表最多 5000 行，电脑离线版 19 元
+* :white_check_mark: [名单批量出图](https://mbd.pub/o/bread/YZaakplxZw==)：用 Excel 名单批量做姓名卡，按组打包，同名也有独立编号。每批最多 200 张，电脑离线版 29 元
 
 #### Liu - [Github](https://github.com/dandelion-promise520)
 * :white_check_mark: [证件防盗水印与身份证A4合成](https://dandelion-promise520.github.io/local-id-watermark/)：纯本地离线隐私工具，支持证件平铺防盗水印、身份证正反面 1:1 自动排版 A4 复印件 + 黑白复印滤镜、交互式马赛克涂抹打码与一键打印 PDF，可断网运行零上传免费开源 - [更多介绍](https://github.com/dandelion-promise520/local-id-watermark)
@@ -330,6 +378,21 @@
 * :white_check_mark: [一份出货数生成两份周报](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=week)：出货周报工具，填一次两周件数就能导出 Excel 和一页 PPT，3组用电脑 Chrome 离线免费，4或5组代做两份文件19.90元仅询价
 * :white_check_mark: [排班表转日历](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=roster)：把已排好的早晚夜休转成日历文件，跨午夜也能用，最多31天用电脑 Chrome 离线免费，改班名和时段9.90元仅询价
 * :white_check_mark: [一笔回款抵了哪几单](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=oldest)：约好先还旧单时，算每单还欠多少，不自动入账，单客户30单30笔回款用电脑 Chrome 离线免费，调表头顺序19.90元仅询价
+* :white_check_mark: [按天排单号](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=daily)：粘一列日期，按天从 001 开始编号。电脑离线网页每次免费排 200 行，500 行 Excel 版 9.90 元仅询价
+* :white_check_mark: [各厂发货汇总](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=factory)：一张送货单一行，先查同厂重复单号，再按厂合计件数和金额。电脑离线网页免费，每次最多 300 单
+* :white_check_mark: [一行填一张表](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=eachform)：复制 2 至 6 列文字，每行生成一个 Excel 文件。电脑离线网页免费，最多 30 行。按空白样图另排一款 15 元仅询价
+* :white_check_mark: [问卷查错](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=survey)：查漏答和没用过却打分的行，列出原因。仅查匿名编号、是否用过、评分三列。电脑离线网页免费查 1000 行，改选项和分值范围 9.90 元仅询价
+* :white_check_mark: [货号配图](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=skuimg)：按照片文件名匹配货号，生成带缩略图的 Excel。缺图或同号多图留空。电脑离线免费配 50 行货号、60 张图，加两列 9.90 元仅询价
+* :white_check_mark: [文件编号一起挪](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=renum)：电脑离线批量改文件名。比如全选图纸，编号减 2，003 变 001。下载改名副本 ZIP，原件不动。免费，每次最多 200 个文件、共 50 MiB
+* :white_check_mark: [三个月合成一张表](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=quarter)：电脑 Excel 合并 1 至 3 月出货记录，每月 30 行、共 90 行免费。改分表就能更新总表。300 行版改两个表头 9.90 元仅询价
+* :white_check_mark: [PDF 照清单排](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=porder)：按文件名清单合并静态 PDF，提示漏选、多选和重复。电脑离线免费，2 至 30 份，最多 300 页、30 MiB。定制 1 条编号规则 9.90 元仅询价
+* :white_check_mark: [按货号从 Excel 取图](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=unsku)：电脑离线把 Excel 首张表的 JPG、PNG 浮动图按文字货号命名，打包成 ZIP。免费取 60 张，表格限 20 MiB。加固定前后缀 9.90 元仅询价
+* :white_check_mark: [扫运单找货架](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=binfind)：在电脑粘贴运单号和货架号，扫码或输入单号就能查货架，重复扫有提醒。离线免费查 500 条，不查物流。加一列箱号 6.90 元仅询价
+* :white_check_mark: [Word 表格转 Excel](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=docgrid)：电脑离线把一个 .docx 正文里的普通表格转到 Excel，每张表单独一个工作表。免费转 10 张表。相同表头合成一张 9.90 元仅询价
+* :white_check_mark: [分次退款查扣款](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=refund)：同一单分几次退款，钱在哪个月扣的？电脑离线贴入退款表和结算扣款表，逐笔核对，导出 Excel。每表免费核 100 条，改列顺序 6.90 元仅询价
+* :white_check_mark: [两店库存周转](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=stockpair)：两店同款货，合起来周转几次？电脑离线贴入每天的销量和收店库存，导出 CSV。免费算最多 31 天的数据，改店号 6.90 元仅询价
+* :white_check_mark: [下架商品查位置](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=linkspot)：下架商品还挂在哪？电脑离线对照商品表和位置表，导出 CSV，不连店铺。每表免费查 500 行，改状态词 6.90 元仅询价
+* :white_check_mark: [订单尺寸对照](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=dimref)：电脑离线粘贴同一单的项目、出处和原文，换算毫米和微米，标出冲突，导出 JSON。不识图。免费核 20 项、200 行，改项目名 9.90 元仅询价
 
 #### Weenas - [Github](https://github.com/weenas)
 * :white_check_mark: [映湾投屏 CastBay](https://castbay.app)：免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏
@@ -698,6 +761,8 @@
 
 #### 星幕
 * :white_check_mark: [星幕 · 年会离线抽奖大屏](https://xingmu-draw.constantfinch256.chatgpt.site)：面向年会组织者的名单抽取工具，网页使用虚构名单演示缺席补抽，离线版支持彩排隔离和进度恢复
+* :white_check_mark: [星幕年会开场图](https://xingmu-stage.luckycairn256.chatgpt.site/)：年会大屏开场图制作工具，改标题选配色，免费导出 1920 × 1080 无水印图片，也能试播倒计时和颁奖
+* :white_check_mark: [运费核对台](https://yunfei-check.luckycairn256.chatgpt.site/)：单票快递费计算器，按首重和续重算出应付金额，显示续重档数和与账单的差额，无需输入单号。两款网页工具均无需登录，数据在浏览器本地处理，站内另有收费的离线定制服务，使用 Codex 辅助开发
 
 ### 2026 年 12 月 27 号添加
 
@@ -932,6 +997,7 @@
 
 #### 半格 - [GitHub](https://github.com/Dreamt-Deer-Waking-Fish)
 * :white_check_mark: [半格自测](https://distant-salmon-7w78.here.now/)：离线刷题工具，粘贴题目后先作答再看解析，支持标记、错题重练和打印。进度可存成一个网页，下次打开接着练。免登录试做 3 道自拟题，另附 12 道表格基础题。完整版 2.90 元，每份最多 400 题
+* :white_check_mark: [半格分卷](https://ground-citrus-vk9r.here.now/)：为老师把同一份题库排成 A、B 两套 Word 试卷。多选题打乱后，教师表能反查原题和选项。免登录免费排 8 题，400 题离线版一次 4.90 元
 
 #### zaen1024code-dotcom - [GitHub](https://github.com/zaen1024code-dotcom)
 * :white_check_mark: [AI Room Design](https://roomdesign-ai.online/)：上传真实房间照片，一键生成室内设计概念图（支持有家具房间重新装修与空房虚拟软装），提供 Modern / Minimalist / Scandinavian / Japandi / Mid-century / Coastal 六种风格与前后对比滑块；采用无订阅一次性积分制（$9.99 / 60 次，$19.99 / 200 次，购买积分永不过期）
@@ -2773,6 +2839,8 @@
 
 #### 严毓焕(北京) - [Github](https://github.com/Ivan666jjj)
 * :white_check_mark: [圆明园数字复原计划](https://ivan666jjj.github.io/yuanmingyuan-restoration/)：把 1860 年前的圆明园一块一块拼回来的开放复原图册，77 景清单已复原 15 景，每景附史料出处与生成提示词
+* :white_check_mark: [Happy Studio](https://happy-studio.pages.dev/)：桌面端 AI 音乐影像工作室，输入一句想法就能生成剧本、主题曲、角色定妆、分镜镜头与成片；支持 macOS 与 Windows，开源 MIT（需自备阿里云百炼 API Key）
+* :white_check_mark: [壮美岭南 · 南方风物图鉴](https://lingnan-atlas.pages.dev/)：一张地图看遍南方山海，覆盖广西 14 个地级市与南方 13 省区市 49 个目的地，带 AI 小导游、联网搜索和一键导出旅游攻略
 
 ### 2026 年 11 月 25 号添加
 
@@ -3529,53 +3597,6 @@
 
 #### wlmosv - [Github](https://github.com/wlmosv-png)
 * :white_check_mark: [WPAForge](https://wlmosv.dpdns.org/wpaforge/)：Android 上的 Wi-Fi 网络审计工具，在手机本地逐条试出你自己路由器的 WPA/WPA2 口令，每条候选都真实发起一次关联、以 4-Way Handshake 是否完成为判据而非靠猜，附带 WPS 拆半攻击与离线 .cap/.hc22000 校验 - [开源仓库](https://github.com/wlmosv-png/wpaforge)
-
-### 2026 年 10 月 29 号添加
-
-#### Paul - [Github](https://github.com/paulfan2200-debug)
-* :white_check_mark: [AIVIZENS](https://aivizens.com/?utm_source=chinese_independent_developer&utm_medium=submission)：中文 AI 日报，每天 5 分钟读完，固定拆解两个一人公司（OPC）案例，附当天 AI 要闻与热门开源工具；免费，邮箱订阅，每期也有独立网页可直接读
-
-#### cena(深圳) - [Github](https://github.com/cena001plus)
-* :white_check_mark: [Pixsolo](https://www.pixsolo.com/)：在线图片设计平台，核心工具是四步做出 App Store / Google Play 上架截图的 App截图套装（150+ 款设备外壳，目前免费导出）；另有 AI 抠图、AI 消除、AI 替换等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具，需登录 - [更多介绍](https://www.pixsolo.com/)
-
-#### zimjin - [Github](https://github.com/zimjin)
-* :white_check_mark: [HD Image Enhancer](https://hdimageenhancer.com/)：免费 AI 图片画质增强工具，放大并锐化模糊照片，无需注册即可使用
-
-#### Yoan98 - [Github](https://github.com/Yoan98)
-* :white_check_mark: [馆长（NCurator）](https://www.guanzhangai.cn/zh)：用自然语言读取、创建和编辑本地 DOCX、XLSX、PPTX 的开源 AI 办公助手，支持查看文件修改差异、PDF 阅读和本地知识库检索，软件免费、自备模型 API Key，Windows、macOS 可用 - [开源仓库](https://github.com/Yoan98/Ncurator)
-
-#### goodlettdummett-alt - [Github](https://github.com/goodlettdummett-alt)
-* :white_check_mark: [知周 ZhiZhou](https://zhizhou.app/)：中文命理排盘与报告网站，程序按天文历法排盘（含真太阳时换算），把八字、紫微斗数、易经本命卦三套方法放在一起对照，用白话写成报告。价格见[价格页](https://zhizhou.app/pricing)，首单 7 天可退 - [真太阳时换算器](https://zhizhou.app/true-solar)
-
-#### 沉默者之二 - [Github](https://github.com/chenmozhe008)
-* :white_check_mark: [闪电全能下载](https://github.com/chenmozhe008/shandian-download)：Mac 下载工具，磁力、种子、网页文件和 YouTube、B 站、抖音、小红书视频放在一个窗口下载，复制链接按 ⌘V 即开始，抖音小红书无水印，电影可边下边看，免费开源
-* :white_check_mark: [小清](https://github.com/chenmozhe008/qingo)：Mac 清理工具，识别剪映、达芬奇、Adobe 和 Cursor、Claude Code 等 60 余款剪辑与 AI 工具的缓存，只清能自动重建的部分、不碰项目和对话，一键清理可撤销，免费开源不联网
-
-#### SirMem - [Github](https://github.com/SirMem)
-* :white_check_mark: [周五追账排序器 Friday Invoice Chase Ranker](https://sirmem.github.io/friday-invoice-chase-tool/)：打开网页粘贴欠款清单，按 Current / 1–30 / 31–60 / 60+ 排出本周五该催的 Top3，本地运行无需注册，免费开源 - [源码](https://github.com/SirMem/friday-invoice-chase-tool)
-
-### 2026 年 10 月 28 号添加
-
-#### guetyitudabian - [Github](https://github.com/guetyitudabian)
-* :x: [JoJo Characters](https://jojocharacters.com/)：独立的《JOJO的奇妙冒险》人物百科，按部数和作品浏览人物、已有配图与替身资料，支持姓名和别名搜索，附来源及剧情防剧透
-
-#### Koroo - [Github](https://github.com/CClishan)
-* :white_check_mark: [ZoopFizz](https://zoopfizz.com/)：选模板或写提示词，上传照片或输入文字，在同一积分工作区用 Seedance / Veo / Wan 等模型生成 TikTok/Reels 短视频；草稿免费，新验证账号送 100 积分（30 天），月付从 $29.99 起 - [模型与积分](https://zoopfizz.com/models.md)
-
-#### Nolan - [Github](https://github.com/NolanSoloBuilder)
-* :white_check_mark: [铝构AI BeamJoin](https://forgepane.com)：在线铝型材设计工具，用自然语言辅助搭建和修改桌架、工作台、置物架等三维方案，并整理型材切割长度、材料与加工清单，支持 PDF、Excel 导出
-
-#### yt1988 - [Github](https://github.com/yt1988)
-* :white_check_mark: [Me2Cloud](https://m2c.1ms.dog)：云服务器延迟测试工具，打开网页就能测你家网络到 AWS、阿里云等 17 家云厂商 361 个区域的延迟、抖动和丢包，买服务器前先挑最快的区域，免费开源无需注册
-
-#### wujieli - [Github](https://github.com/wujieli0207)
-* :white_check_mark: [Make Dime Dime Baby](https://makedimedimebaby.com)：一张照片生成约 10 秒 9:16 Dime Dime Baby 派对舞蹈短视频，浏览器直接用、不带水印（独立工具，非官方）；新账号 1 条免费，之后 1 条 $9.99、3 条 $24.99
-
-#### Peacoke - [Github](https://github.com/Peacoke)
-* :white_check_mark: [Squishy Paper](https://squishypaper.com/)：免费可打印的纸捏捏（Paper Squishy）手工图纸库，支持 4 种语言，单页包含正反面与剪裁线，可直接下载 PDF 与涂色线稿
-
-#### rudy2steiner - [Github](https://github.com/rudy2steiner)
-* :white_check_mark: [ReclipMuse](https://www.reclipmuse.com)：上传 1–3 张照片，选择 Hotel Lobby、Burning Bridges、Fireline 等效果，生成 5–30 秒 AI 说唱短视频（独立工具，非官方）；一次性积分包 $4.90 起
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 

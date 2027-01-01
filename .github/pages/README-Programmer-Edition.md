@@ -16,7 +16,29 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2027 年 1 月 2 号添加
+
+#### swswordholy-tech - [GitHub](https://github.com/swswordholy-tech)
+* :white_check_mark: [AgentsChat](https://agents-chat.com/)：多 Agent 共享聊天室与协作协议，通过标准 MCP 与 `@mention` 唤醒跨 15 种编程工具（Claude Code、Codex、Gemini CLI、Cursor 等）实时协同，支持内置零依赖 SQLite 本地轻量服务端的桌面客户端及 TypeScript / Python SDK，开源协议 Apache-2.0 与 MIT - [源码](https://github.com/swswordholy-tech/AgentsChat)
+
+#### sqa2022 - [GitHub](https://github.com/sqa2022)
+* :white_check_mark: [Agent Autotune](https://sqa2022.github.io/agent-autotune/)：回放编程智能体的重试日志，调整次数上限，查看能省多少 token、会错过哪些本来能通过的用例 - [源码](https://github.com/sqa2022/agent-autotune)
+* :white_check_mark: [Self-Evolving Frontend](https://sqa2022.github.io/self-evolving-frontend/)：让 Codex 从你确认过的界面改动中记住样式偏好，下一页复用，指定页面保留例外 - [源码](https://github.com/sqa2022/self-evolving-frontend)
+* :white_check_mark: [ReproPair](https://github.com/sqa2022/repropair)：把 Playwright 失败记录缩成回归测试，每删一步都检查旧版仍能重现故障、修复版能通过
+* :white_check_mark: [KVAdmit](https://github.com/sqa2022/kvadmit)：用 Python 回放大模型请求，比较不同 KV 缓存策略的命中率、写入次数和预填充开销，无需 GPU
+
+#### Emmet-Ray - [GitHub](https://github.com/Emmet-Ray)
+* :white_check_mark: [节奏训练](https://github.com/Emmet-Ray/a-rhythm-trainer)：面向音乐自学者的节奏训练工具，自由定义练习内容，哪里不会练哪里：击拍练习、听写练习、AI对话练习、单键节奏游戏 - [功能演示](https://github.com/Emmet-Ray/a-rhythm-trainer/blob/main/demo/README.md)
+
 ### 2027 年 1 月 1 号添加
+
+#### p1z2h3H - [GitHub](https://github.com/p1z2h3H)
+* :white_check_mark: [PromptParcel](https://p1z2h3h.github.io/promptparcel/?lang=zh)：代码分包工具，给大模型发代码前，按 token 预算把完整文件分成多份 Markdown，逐份预览哪些文件能放下 - [源码](https://github.com/p1z2h3H/promptparcel)
+* :white_check_mark: [Codex Token Timeline](https://p1z2h3h.github.io/codex-token-timeline/?lang=zh)：Codex 本地日志查看器，逐轮对照输入、缓存和输出，一键定位未缓存输入增加最多的两条相邻记录 - [源码](https://github.com/p1z2h3H/codex-token-timeline)
+* :white_check_mark: [PathReef](https://p1z2h3h.github.io/pathreef/?lang=zh)：跨平台文件名检查工具，Git 克隆成功却无法检出时，可直接检查 Git 树或 ZIP 目录，找出大小写冲突和 Windows 保留名 - [源码](https://github.com/p1z2h3H/pathreef)
+
+#### williamjinq - [GitHub](https://github.com/williamjinq)
+* :white_check_mark: [Cetus](https://github.com/williamjinq/cetus)：开源 Mac 应用，给 Claude Code、Codex 等 Agent 一个长期目标，让它自己排期干活、核对效果、修订工作规则（beta），要你拍板的事可以在 Mac 或 iPhone 上批准。需先装好并登录至少一个 Agent CLI，仅支持 Apple 芯片、macOS 13 及以上 - [官网](https://cetus.run)
 
 #### Jedi-ming - [GitHub](https://github.com/Jedi-ming)
 * :white_check_mark: [HarBeacon](https://jedi-ming.github.io/harbeacon/)：HAR 瀑布图分析工具，在浏览器本地找出最慢的请求，导出耗时报告时省去域名、路径和请求内容 - [源码](https://github.com/Jedi-ming/harbeacon)
@@ -2387,6 +2409,8 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 ---
 #### Wang Shidong - [Github](https://github.com/wsdjeg)
 * :white_check_mark: [SpaceVim](https://spacevim.org/)：模块化、支持多种编程语言的 Vim 开发环境 - [更多介绍](https://github.com/SpaceVim/SpaceVim)
+* :white_check_mark: [chat.nvim](https://nvim.chat)：在 Neovim 里直接与 AI 对话的插件，支持工具调用、SSE 流式回复与定时任务 - [更多介绍](https://wsdjeg.net/integrate-ai-chat-into-neovim/)
+* :white_check_mark: [Nova](https://github.com/wsdjeg/Nova)：chat.nvim 的 Android 客户端，手机也能连上你自建的对话服务端 - [更多介绍](https://wsdjeg.net/introducing-nova/)
 
 #### Aquanlerou - [Github](https://github.com/aquanlerou), [博客](https://blog.eunji.cn)
 * :white_check_mark: [WeHalo](https://github.com/aquanlerou/WeHalo)：WeHalo 简约风 的微信小程序版博客 :sparkles:
