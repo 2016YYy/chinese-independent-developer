@@ -4,6 +4,12 @@
 
 ### 2027 年 1 月 2 号添加
 
+#### Ethan
+* :white_check_mark: [DubNightLive](https://dubnightlive.me/)：免费、独立的浏览器配音游戏，和朋友共享一个麦克风，为短动画配音、改写台词并导出 MP4
+
+#### Lolopip - [GitHub](https://github.com/Mot699)
+* :white_check_mark: [Lolopip](https://www.lolopip.com/)：给 2–3 岁孩子的认知小游戏，在 Kindle 自带浏览器里打开，大人念题、孩子点图，不用越狱。中英双语，免费、无广告、免注册。目前只在电脑模拟里测过，没在真机上测过
+
 #### Ivan Loh - [GitHub](https://github.com/IvanLohCK)
 * :white_check_mark: [HealthPets](https://apps.apple.com/hk/app/healthpets/id6833379830)：iPhone 宠物养成游戏，授权读取「健康」中的步数后，走路就能让宠物长大，还能沿 10 条插画小径收集 40 件宝藏。英文界面，免费游玩，有可选内购和激励广告。仅在中国大陆以外的 App Store 上架，包括新加坡、马来西亚及港澳台地区。宠物插画和动画帧由 AI 生成
 
@@ -89,7 +95,7 @@
 * :white_check_mark: [Wickhollow](https://wickhollow.pingchengtech.com/)：免费 3D 网页肉鸽割草游戏，点开就能玩；同时点亮四座火盆灼烧全场敌人，带上会打拳的兔子，看你能撑几夜，支持中英文
 
 #### xianliflc - [GitHub](https://github.com/xianliflc)
-* :white_check_mark: [移植游戏](https://xianliflc.github.io/java_port_games/)：老 Java 手机游戏的非官方移植版，浏览器里直接玩，免费免注册，含原版素材 - [更多介绍](https://github.com/xianliflc/java_port_games)
+* :white_check_mark: [移植游戏](https://xianliflc.github.io/java_port_games/)：老 Java 手机游戏的非官方多平台移植版（Windows、macOS、Linux、Android、网页），可下载也可在线玩，免费免注册，含原版素材 - [更多介绍](https://github.com/xianliflc/java_port_games)
 
 #### 小蚁搬搬队
 * :white_check_mark: [小蚁搬搬队](https://www.bilibili.com/video/BV1kX27zXEcN/)：微信益智小游戏，在五个槽位里安排蚂蚁搬走同色像素方块，闯过海岛十二关可寄出灯塔明信片。链接为玩法演示，在微信搜「小蚁搬搬队」即可游玩，含可选激励视频广告

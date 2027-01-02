@@ -32,6 +32,42 @@
 
 ### 2027 年 1 月 2 号添加
 
+#### 了然团团（北京智迹未来科技有限公司）
+* :white_check_mark: [了然团团 · 电视尺寸对比](https://getliaoran.com/guide/电视/75-vs-85)：输入观看距离和电视墙净宽，拖动白线比较 75 寸和 85 寸，再用两款小米电视的实际机身宽度算出两侧余量。工具免费，部分商品链接可能带来佣金
+
+#### CloudZou - [Github](https://github.com/CloudZou)
+* :white_check_mark: [SaraCloud Tools](https://tools.saracloud.app/zh)：给人不在美国的创业者用的美国 LLC 工具站，按顺序讲清注册、EIN、开户、收款和每年报税。可在浏览器里生成 Form 5472 报税文件，并查 185 个国家和地区能用哪些收款平台，免费、无需注册，另有 9.99 美元的美国地址类型检测
+
+#### Axis Desk
+* :white_check_mark: [Axis Desk 双人镜头连续性检查器](https://github.com/pzydjthrq-bit/axis-desk)：给拍摄和剪辑用的离线预演工具。拖动机位或切换画面翻转，看看切镜后两人是否互换左右。下载仓库里的 index.html 即可打开，内置 8 个例子，支持中文和英文，免费，无需上传原片
+
+#### Simon
+* :white_check_mark: [CaptionPull](https://captionpull.com)：YouTube 视频转文字稿工具，粘贴链接几秒拿到带时间戳的全文，可复制或下载 TXT、SRT、VTT，每天 3 条免费、不用注册
+
+#### Arron
+* :white_check_mark: [食谱日记本](https://apps.apple.com/cn/app/id6805721067)：支持 iOS 和微信小程序。把小红书、抖音、哔哩哔哩（B站）、快手、Instagram 和 TikTok 的做饭视频整理成食材用量和图文步骤，还能把拿手菜做成菜单，发给家人在线点菜。还能按冰箱现有食材匹配已存菜谱，一键汇总采购清单
+
+#### AI Make Money
+* :white_check_mark: [接单报价计算器](https://aimakemoney.io/zh/tools/freelance-rate-calculator#project-quote)：给按项目收费的自由职业者算改稿费。填入原价、平台抽成和工时，就能看到多改一轮后每小时还剩多少钱，以及维持目标时薪要补收多少。支持人民币，可免费下载给客户的报价单，无需注册
+
+#### 落落
+* :white_check_mark: [CoordMap](https://www.coordmap.com/)：面向全球用户的英文地理与时间查询工具，支持经纬度查询、坐标转换、海拔查询、世界时钟、日出日落查询，免费无需注册
+
+#### chowtind - [GitHub](https://github.com/chowtind)
+* :white_check_mark: [YesToolbox](https://yestoolbox.com/zh-cn/)：免费在线小工具合集，可以做证件照并排成相纸、给照片里的人脸打码、合并和签名 PDF、检测二手电脑的键盘和屏幕坏点，还有线上掷筊，共 70 多个。PDF 和照片在浏览器里处理，不上传，免注册，支持简繁中文等 34 种语言
+
+#### Chloe Bennett
+* :white_check_mark: [Image to Video AI](https://image-to-video-ai.net/)：上传一张照片、写一句动作描述，就能生成短视频的在线 AI 工具
+
+#### zollero - [GitHub](https://github.com/zollero)
+* :white_check_mark: [TypeMosaic](https://typemosaic.com/zh-hans/chinese-typing-test/)：免费中文打字练习，支持拼音、注音和仓颉，选字上屏后才计分。老师可以把同一篇限时练习做成链接或二维码发给全班，学生无需注册 - [更多介绍](https://typemosaic.com/zh-hans/chinese-typing-for-teachers/)
+
+#### 张超（AppGreat） - [GitHub](https://github.com/eximpression)
+* :white_check_mark: [Ever Play - HiFi 高清网盘音乐播放器](https://apps.apple.com/cn/app/ever-play-hifi-%E9%AB%98%E6%B8%85%E7%BD%91%E7%9B%98%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%99%A8/id1202642773)：在 iPhone / iPad 上播放自己的 FLAC、DSD 等无损音乐，可连接本地文件、网盘、SMB/WebDAV、Navidrome 和飞牛音乐曲库，支持离线下载、CarPlay 和外接 DAC 输出设置。免费下载，含 App 内购买；需要 iOS / iPadOS 15 或更高版本 - [官网](https://appgreat.com/Fancy/)
+
+#### 清单工坊
+* :white_check_mark: [只改这里](https://only-here-review.delightfulcacao129.chatgpt.site/)：图片改稿核对工具，圈出修改范围，对比原稿、改稿和返修稿，提醒已确认的区域再次变动，导出带坐标的返修说明。同尺寸图片，浏览器本地处理，免费免登录
+
 #### Smallbatch Desk
 * :white_check_mark: [Folio 婚宴席卡排版工具](https://smallbatch-desk.netlify.app/place-cards/)：从表格粘贴姓名和桌号，免费生成对折席卡。每张 A4 纸排四席，单面打印、对折后两侧都能看到姓名。英文界面，免注册，另售 7 美元活动套装
 
@@ -3529,74 +3565,6 @@
 
 #### Hsiao-Yi Yang - [网站](https://www.nihongotojapan.com/zh-cn)
 * :white_check_mark: [Nihongo to Japan](https://www.nihongotojapan.com/zh-cn)：日语自学网站，从五十音到 JLPT N1，650+ 篇文法解说、191 课自学教材、程度测验与动词变化表，支持简体中文等 9 种界面；核心内容免费无需注册，另有可选支持方案（额外练习与 PDF），网站含广告
-
-### 2026 年 11 月 1 号添加
-
-#### Jeff Song - [About](https://trustbible.org/en/about/)
-* :white_check_mark: [TrustBible Bible Word Counter](https://trustbible.org/zh-cn/bible-word-counter/)：KJV 与和合本全文词频统计，输出命中经文、旧约/新约分部计数并支持 CSV 导出；中英双语界面，无需注册，按字面字符匹配、不做神学解释
-
-#### xuantingjiang39 - [Github](https://github.com/xuantingjiang39)
-* :white_check_mark: [旅伴 TripMate](https://111.230.133.155/)：家庭出游 AI 行程工具，按目的地、预算和同行需求整理可编辑的每日安排、交通与费用，网页和 Windows 可导出 PDF；支持网页、Windows 和安卓（Beta），游客预览第 1 天，AI 生成使用额度 - [介绍与下载](https://github.com/xuantingjiang39/TripMate)
-
-#### clarkloveProduct - [Github](https://github.com/clarkloveProduct)
-* :white_check_mark: [听笺](https://tingjian.art/)：粘贴中英文文章或导入公众号链接，自动提炼 AI 文字要点，点击后生成语音，先听重点再听原文，支持倍速播放、七天账号记录和跨设备续听
-
-#### tumingke0 - [Github](https://github.com/tumingke0)
-* :white_check_mark: [DisconfirmAI](https://disconfirmai.com/zh)：AI 投资研究与阅读平台，下结论前先找可能推翻自己判断的证据。每天整理公开来源的 AI 与投资资讯，每条附原文链接；可以对着财报和数据做研究，让雷达按你写下的条件定时扫描变化，也能写下自己的投资体系，另有 AI 100 榜单和产业地图。阅读和投资体系永久免费，注册送 400 积分，不提供买卖建议
-
-#### z4none - [Github](https://github.com/z4none)
-* :white_check_mark: [Kyna Player](https://kyna.fynxlab.com/)：Windows 视频播放器，支持 GPU 播放、DLSS 画质增强和 AI 字幕工具
-
-#### kian - [Github](https://github.com/BossChow)
-* :white_check_mark: [Logo Animation AI](https://logoanimationai.com/)：上传静态 Logo，选择动效模板或用文字描述效果，生成用于品牌展示、视频片头和社交媒体的 Logo 动画，无需掌握剪辑或关键帧
-
-#### szj2ys - [Github](https://github.com/szj2ys)
-* :white_check_mark: [Pic2SVG](https://pic2svg.com/)：上传普通图片（JPG/PNG 等），转成可编辑的 SVG 路径，浏览器本地运行、文件不上传，2 MB 以内免费无需注册，另附 SVG 结构检查器 - [SVG checker](https://pic2svg.com/svg-cut-file-checker/)
-* :white_check_mark: [Big Walk Guide](https://thebigwalk.world/en/protocols)：Big Walk 非官方中英攻略，浏览器内信号码规划器、坐标查询与谜题 walkthrough，免费无需注册
-* :white_check_mark: [imgmov Image Prep](https://imgmov.com/resize-image-for-ai-video)：浏览器内图片预处理工具，为 AI 视频首帧裁剪或补边到指定比例，本地导出 JPEG / PNG，免费、无需注册
-
-#### Li Wen - [Github](https://github.com/wenliabc2007)
-* :white_check_mark: [Roam Radio](https://roamradios.com/)：全球网络电台目录与播放器，按国家、音乐流派、语言或在 3D 地球上找台，浏览器直接收听，每个电台有独立详情页，免费无需注册
-
-#### 湾区AI日历(广东) - [Github](https://github.com/tgchtggn29-bit)
-* :white_check_mark: [湾区 AI 日历](https://wqai.ltd/)：粤港澳大湾区 AI 活动与赛事日历，把深圳、广州、中国香港、东莞、珠海的 AI 大会、行业沙龙和黑客松按城市和日期排好，每天核对一次，每场都带主办方与官方报名入口，可一键订阅到手机日历
-
-#### LinMoQC - [Github](https://github.com/LinMoQC)
-* :white_check_mark: [Magic Resume](https://www.magic-resume.cn/)：开源 AI 简历工作台，支持实时预览、按目标岗位获取建议，逐条采纳或跳过 AI 修改；提供中英文、可自定义模板及 PDF/JSON 导出，云端版提供免费和付费计划 - [源码](https://github.com/Magic-Resume/Magic-Resume)
-
-#### Linky - [Github](https://github.com/Linky-AIinlink)
-* :white_check_mark: [ReferralCodes Canada](https://referralcodescanada.com/)：加拿大推荐码与注册奖励目录，查找、比较并分享各种服务的推荐码，了解奖励详情、资格要求和分享规则，帮助用户在加拿大获取更多优惠
-
-### 2026 年 10 月 31 号添加
-
-#### 18841144913 - [Github](https://github.com/18841144913)
-* :white_check_mark: [KanaCraft 卡娜日语 / 卡娜英语](https://kanacraft.cn/library)：面向中文用户的日语与英语自学网站，日语从零基础五十音与听写入门，覆盖 JLPT N5–N1 词汇和教材词书，英语用打字、听写、卡片与连连看背单词并带语法知识库，覆盖四六级、考研与雅思托福词库；基础功能免费、会员可选 — 浏览器即可用，适配手机、平板与电脑 - [卡娜英语](https://english.kanacraft.cn/)
-
-#### ceasarXuu - [Github](https://github.com/ceasarXuu)
-* :white_check_mark: [豆门](https://doumen.work/)：面向拼豆爱好者的图纸识别与制作 App，导入现成图纸或照片后核对网格与颜色，编辑导出并记录制作进度；免费、无需注册，支持 iOS / iPadOS 与 Android - [原创图纸与入门教程](https://doumen.work/blog/beginner-guide/)
-
-#### Jun Dong - [Github](https://github.com/dj05305)
-* :white_check_mark: [ChanScout](https://chanscout.com/)：中文 Telegram 公开资源目录，收录可核验的频道、群组与机器人，支持分类浏览与持续核验，免费使用
-
-#### isixe - [Github](https://github.com/isixe)
-* :white_check_mark: [BGX](https://bgx.itea.dev/)：AI 抠图工具，内置 U2Net / ISNet / BRIA RMBG 等 9 个模型，全部在浏览器本地推理、图片不上传，可导出透明 PNG、白底 JPG 或 WebP，另有 Windows 桌面版可离线使用，免费无需注册 - [开源仓库](https://github.com/isixe/bgx)
-* :white_check_mark: [bg2x](https://bg2x.itea.dev/)：AI 图片无损放大工具，Real-ESRGAN / Swin2SR / Real-CUGAN 共 10 个模型本地推理，最高 4 倍放大、GPU 加速、批量导出 ZIP，图片不上传、首次下载模型后可离线，免费开源 - [开源仓库](https://github.com/isixe/bg2x)
-
-### 2026 年 10 月 30 号添加
-
-#### yehyakin - [Github](https://github.com/yehyakin)
-* :white_check_mark: [IPZOR](https://ipzor.com/)：IP 地址查询与网络检测工具，查公网 IP、大致地区、ASN 和运营网络，还能对比网站出口、DNS、WebRTC 检测结果，每条数据都标明来源，免费无需注册
-* :white_check_mark: [HKDone 香港办事指南](https://hkdone.com/)：给内地短期访港用户的办事指南，整理 33 项香港银行开户、电话卡、支付和交通服务的办理条件、所需材料和步骤，没有香港身份证也能提前准备
-* :white_check_mark: [VAQIRA · 独立产品收入榜](https://vaqira.com/)：独立开发者真实收入排行榜，每个数字都附创始人公开的原文出处，不估算、不换算，每天更新，数据按 CC BY 4.0 开放下载 - [收录规则](https://vaqira.com/method/)
-
-#### pydaxing - [Github](https://github.com/pydaxing)
-* :white_check_mark: [食愿小灶](https://github.com/pydaxing/shiyuan#readme)：面向两个人或一家人的家庭餐食协作微信小程序，一起选菜、安排每餐、调整备菜用量、整理采购清单；微信搜索「食愿小灶」使用 - [更多介绍与小程序码](https://github.com/pydaxing/shiyuan#readme)
-
-#### KorlynShae - [Github](https://github.com/KorlynShae)
-* :x: [Asteriadne](https://korlyn.xyz)：实用网站与在线工具导航，每个网站都实际打开核实过并配有中文介绍和截图，按主题分类浏览，免费无需注册
-
-#### wlmosv - [Github](https://github.com/wlmosv-png)
-* :white_check_mark: [WPAForge](https://wlmosv.dpdns.org/wpaforge/)：Android 上的 Wi-Fi 网络审计工具，在手机本地逐条试出你自己路由器的 WPA/WPA2 口令，每条候选都真实发起一次关联、以 4-Way Handshake 是否完成为判据而非靠猜，附带 WPS 拆半攻击与离线 .cap/.hc22000 校验 - [开源仓库](https://github.com/wlmosv-png/wpaforge)
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
